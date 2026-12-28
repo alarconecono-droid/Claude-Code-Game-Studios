@@ -1,0 +1,519 @@
+1400|You can come back whenever you want.
+1401|Quest noted in Menu › Quests
+1402|You receive: {}. The fog clears a little.
+1403|That's *{} of {}*. You can do it!
+1404|It's still there, by the shore. Be careful.
+1405|You have *{} of {}*. {}
+1406|Chapter complete
+1407|The Squallet kicks inside the net. It won't let anyone get close!
+1408|Tangled Squallet
+1409|Ayla cuts the net carefully. The Squallet leaps for joy and swims away.
+1410|Done! Go back to {}
+1411|{}: {} of {}
+1413|Velaria
+1414|Auron
+1415|Luminara
+1416|Done! Go back to {}.
+1417|· {} of {}
+1418|Tracking
+1419|Track
+1420|Neighbors with a
+1421|over their heads need help. Every quest brings a little color back to the world.
+1422|Completed: {} of {}
+1423|You have no quests pending.
+1424|◆ {}, from {}
+1425|Your spirits rest here. Tap them to pet them: their affinity goes up
+1426|once for every battle you win
+1427|♪ Sing together
+1428|{} {} here.
+1429|spirits live
+1430|spirit lives
+1431|Your haven is empty. Bond with a wild spirit and it will come to live here.
+1432|is happy. Win another battle to pet it again.
+1433|loves you more. Affinity {}/100{}
+1434|It learned something new!
+1435|Color has returned to {}
+1436|The fog clears
+1437|Mom gives you: {}. The party rests.
+1438|You can smell soup from the door. Ayla closes her eyes for a moment.
+1439|Ayla! Come in, come in. And who's your friend?
+1440|I'm Lia, ma'am. I come here every day…
+1441|Lia! Of course. I'm sorry, dear. My head is in the clouds.
+1442|Mom serves the soup. She tries a spoonful and goes still.
+1443|Something's missing. I've made it a thousand times… What did I use to put in it?
+1444|I don't know, Mom. I… don't remember either.
+1445|Thyme, Mom. You used to say it was your secret.
+1446|Thyme! See? That's what I have you for.
+1447|There are little notes stuck to the wall: “door”, “cup”, “salt”.
+1448|I write them for myself. That way things don't get away from me.
+1449|The last note says: “Ayla = my daughter”. The handwriting is shaky.
+1450|…I'm going to check on the firewood.
+1451|Don't make that face. As long as I read it every morning, I'll know it every morning.
+1452|The fog comes from the north, Mom. We're going to stop it.
+1453|Go. But eat first. I still know how to do that.
+1454|Yes? Ah, the girl with the fire. Come in, it's cold out.
+1455|There's a plate of food in front of Ayla's chair. Nobody has touched it.
+1456|I put that plate out every night. I don't know who it's for. But if I don't, I can't sleep.
+1457|It smells good. I don't know why I want to cry.
+1458|It's for someone who loves you very much. She's on her way.
+1459|Then I'll keep it covered, so it doesn't get cold.
+1460|Mom doesn't open. You can hear her singing softly behind the door.
+1461|It's the song she sang to you when you were little. She forgot the words, but not the tune.
+1462|Ayla leans her forehead on the door and finishes the song with her.
+1463|…What a lovely voice. Do we know each other?
+1464|A little. I'll be back for dinner.
+1465|Look at the grass! You can see the spirits now. Some play, some chase and some run away.
+1466|If you reach one *without being seen*, you strike first. Fwoo!
+1467|Ayla, can we stop by your house? I want to see how your mom is.
+1468|The lake! Do you remember when you pushed me into the water?
+1469|I pushed you? No… Did that really happen?
+1470|She gave it to the well. It's gone.
+1471|Then I'll remember it for both of us. You screamed louder than I did.
+1472|Bastian, tell them about the time you laughed on the bridge.
+1473|I don't know what you're talking about. I don't laugh.
+1474|He means it. Zephyr lowers his head.
+1475|Someday you're going to laugh again. And we won't let go of that day.
+1476|Fwoo! It smells like soup! Someone's cooking around here.
+1477|It smells… good, I guess.
+1478|You guess? Ayla, it's *the* soup. Your mom's.
+1479|Oh. Is it?
+1480|Brasa moves a little closer to her and says nothing.
+1481|The fog is thicker. You should see your mother before going north.
+1482|When I was a boy, I used to stand guard so I wouldn't dream.
+1483|And now?
+1484|Now I stand guard so that you can dream.
+1485|Did you notice? When we won back home, the colors returned.
+1486|The fog doesn't paint things gray. It *forgets* their color. When someone remembers it, it comes back.
+1487|At the well we could have traded memories for strength. We didn't.
+1488|Do you regret it?
+1489|No. Today I remembered the bridge, and I walked lighter.
+1490|The signs are blank.
+1491|Nobody erased them. It's just that nobody knows what they said anymore.
+1492|Someone is taking the names. And it's not just the fog.
+1493|Fwoo! It's raining here and the village is gray again. It wasn't like this before.
+1494|There's a light on in my house. And I can see *two* shadows in the window.
+1495|Someone was standing on the road. When Ayla blinked, they were gone.
+1496|*An empty plate* was left on the ground, wiped clean.
+1497|Who takes a plate into the forest?
+1498|The same figure. It watches Anvil Outpost from far away, the way you'd watch a party.
+1499|Hey! What's your name?
+1500|The figure opens its mouth. No name comes out. And it melts into fog.
+1501|Someone was sewing, sitting on the rock. When they see you, they leave without hurrying.
+1502|They left a scrap of cloth. Something is embroidered on it… “*Pim*”.
+1503|The boy from my village?
+1504|Tower of Echoes. Your best mark: floor {}.
+1505|Climb from floor {}
+1506|You continue from your last rest.
+1507|Start on floor 1
+1508|To warm up.
+1509|Leave
+1510|It's a mirror as tall as a tower. Inside, every battle someone wanted to forget is repeating itself.
+1511|Fwoo! Each floor is harder. Every five floors there's a boss and a rest.
+1512|Enter the Tower of Echoes?
+1513|Enter
+1514|If you lose, you don't lose anything.
+1515|Not yet
+1516|Floor {}
+1517|Floor {} cleared! You receive: {} and {} Lumens.
+1518|Floor {} cleared
+1519|Climb to floor {}1
+1520|There's a boss!
+1521|Go down for now
+1522|Your mark is saved.
+1523|Tower of Echoes
+1524|Code copied. Paste it in your notes.
+1525|Press and hold the code to copy it.
+1526|That code isn't valid. Copy all of it, from ANIMA to the end.
+1527|Game recovered!
+1556|The one who forgot whom he guarded
+1557|Fog in the shape of a wolf
+1558|The light that was left empty
+1559|He chained his own ánima
+1560|The one who never had a name
+1561|A very sticky problem
+1562|The mine still winds it up
+1563|What Lia doesn't dare to say
+1564|The watch that never ended
+1565|{} changes form
+1566|“Blow on it, it's hot!” says Mom. She always says it too late.
+1567|Ayla has burned her tongue three Sundays in a row. She never learns to wait.
+1568|Lia closes her eyes to taste it. She says it's better that way.
+1569|The pot
+1570|Thyme. That's the secret. Now you know it too.
+1571|Outside it was raining. Inside, nothing else was needed.
+1572|Ayla was afraid of the water, and embarrassed to say so.
+1573|“I was scared too,” said Lia. And she pushed her in.
+1574|The sun
+1575|They swam until the sun touched the water. Neither wanted to be the first to get out.
+1576|The flowers
+1577|Lia gave every fish a name. Ernesto was the one with the spot.
+1578|They came home soaked. Mom didn't ask anything: she put two towels by the fire.
+1579|Bastian slipped, landed on his backside… and laughed. He really laughed.
+1580|Ayla didn't dare move, in case the laugh got scared away.
+1581|“Did you hear that?” whispered Lia. “He does have teeth.”
+1582|The castle
+1583|Since that day, Bastian always crosses the bridge a little more slowly.
+1584|It lasted four seconds. They both remember every one of them.
+1585|Memory
+1586|The well kept this memory. Only the shapes are left.
+1587|Tap the sparkles to remember. Swipe to look around.
+1588|Skip
+1589|Keep this memory
+1590|Memories
+1591|View
+1592|You gave it to the well
+1593|Echo of Lia
+1594|A reflection that learned to be afraid.
+1595|The echo draws its bow. Its hands shake, just like Lia's.
+1596|Don't listen to her, Lia! Listen to yourself!
+1597|Silent Arrow
+1598|Rain of Oblivion
+1599|Echo of Bastian
+1600|A guard who won't let himself rest.
+1601|The echo drives its spear into the ground. It won't let anyone through.
+1602|That's not you, Bastian! You know when to let go!
+1603|Eternal Watch
+1604|Gray Gale
+1605|Lia's Chapter: Grandma's Bow
+1606|Something shines by the water in Copper Oasis. Lia won't say why it scares her.
+1607|On the shore there's an old bow with a broken string. Lia picks it up carefully.
+1608|It's just like my grandma's. She taught me to shoot.
+1609|You never talk about her.
+1610|Because I can barely remember her voice. And if I forget it… who will be left to remember?
+1611|Lia's reflection stands up on the water. It isn't smiling.
+1612|Who are you?
+1613|“I'm who you'll be the day nobody remembers you.”
+1614|The echo lowers its bow. What does Lia tell it?
+1615|“I'm afraid of being forgotten. And that's okay.”
+1616|Lia accepts her fear: RES +8 and MAG +4
+1617|“As long as I remember my loved ones, they won't be alone.”
+1618|Lia looks after her loved ones: HP +70
+1619|My grandma used to sing while she strung the bow. Badly. She was a *horrible* singer.
+1620|I'm afraid of disappearing. There. I said it.
+1621|The echo looks at her for a moment. It looks a lot like someone she loved.
+1622|“Then sing,” it says. And it turns into water.
+1623|Sing one for us.
+1624|I'm going to remember you. Even if you don't want me to.
+1625|You'll regret it.
+1626|Bastian's Chapter: The Last Watch
+1627|There's a spear stuck in the Field of Spheres, east of the moor. Bastian can't take his eyes off it.
+1628|An old spear is stuck in the ground. Bastian stops dead.
+1629|That's how we marked our guard posts, back in the Peaks.
+1630|Was this one yours?
+1631|One like it. One night I fell asleep.
+1632|Nothing bad happened. But it could have. I haven't slept through a night since.
+1633|There's a guard beside the spear. He has Bastian's face, and his eyes are wide open.
+1634|“If you close your eyes, you lose them all.”
+1635|…I say that to people. It sounds worse from the outside.
+1636|The echo is still standing, exhausted. What does Bastian do?
+1637|He sits down beside it and lets Ayla keep watch.
+1638|He trusts the others: HP +60 and SPD +4
+1639|He takes its spear: “Your shift is over.”
+1640|He relieves himself of duty: ATK +8 and DEF +5
+1641|Soldier: you are relieved. You can go to sleep.
+1642|Ayla. Will you stay up for a while?
+1643|The echo stands to attention, out of habit. Then it smiles, closes its eyes and turns into wind.
+1644|All night, if you like.
+1645|Bastian sleeps four hours straight. He snores. Nobody tells him.
+1646|Well, I'm going to tell him.
+1647|New chapter in Menu › Quests
+1648|Lia keeps looking east, toward the oasis.
+1649|Lia. You feel it too, don't you?
+1650|It's nothing. Let's go.
+1651|Fwoo… When someone says “it's nothing”, it's always something.
+1652|Bastian hasn't spoken for a while. Even longer than usual.
+1653|There's a spear stuck in the Field of Spheres. He saw it. He's pretending he didn't.
+1654|We can walk right past.
+1655|We can. But we don't want to.
+1656|Lightning
+1657|Staff
+1658|Chain
+1659|Pulse
+1660|Paralyzed
+1661|Voltaic Arc
+1662|Lightning on one enemy
+1663|Thunderstorm
+1664|Lightning on all
+1665|Chain Lightning
+1666|Lightning ×4 at random
+1667|Daybreak
+1668|Light and lightning on all
+1669|Thorn Whip
+1670|Chain and plant ×2 on one enemy
+1671|Bramble Patch
+1672|Sweet Sap
+1673|Fierce Vine
+1674|Chain and plant ×3 on one enemy
+1675|Great Bloom
+1676|Plant on all with the full strength of the forest
+1677|Dawn Staff
+1678|Storm Staff
+1679|Lightning Scepter
+1680|Broken Chain
+1681|Bramble Chain
+1682|Ancient Forest Chain
+1683|Storm Sun
+1684|Eye of the Hurricane
+1685|Electric Sea
+1686|Burning Forest
+1687|Gale of Petals
+1688|Ondalia Spring
+1689|Blooming Bolt
+1690|Gray Mage
+1691|He wants the fog to erase one of his memories. Just one.
+1692|You don't understand! I NEED to forget!
+1693|Careful! His staff is throwing sparks! Now he attacks *twice* per round.
+1694|Gray Lightning
+1695|Veil of Oblivion
+1696|Nameless Storm
+1697|The fox of the forest. He charges a toll.
+1698|The one who wants to forget
+1699|Bramble
+1700|Fox of the forest. He was chained up once. He broke the chains and kept them.
+1701|A tiny mushroom that grew among the chains. When summoned, the forest strikes all enemies and heals the party's wounds.
+1702|Glimmer
+1703|A mage from Luminara. He helped lock up the ánimas and wanted to forget it. Now he wants to make it right.
+1704|A winged spark that came back when he stopped hiding. When summoned, light and lightning fall on all enemies.
+1705|Giggling Mushroom
+1706|Spark
+1707|Bear in Bloom
+1708|Lightning Bolt
+1709|Ancient Forest
+1710|White Storm
+1711|Yako joins the party.
+1712|Fwoo! There are more than three of us now. In *Menu › Status* you choose who fights. And in the middle of a fight, the *Swap* button brings in whoever is resting.
+1713|A chain whistles through the air and sticks in the ground, right in front of Ayla.
+1714|Halt, travelers. This forest has a toll.
+1715|We don't have much on us.
+1716|I don't want lumens. I want *a story*. With this fog, nobody tells me any stories anymore.
+1717|We're looking for the guardian of the shrine. My mom is forgetting me.
+1718|That's a sad one. And the sad ones are true. But only those who can fight go north.
+1719|Poof! I'll watch! I'll watch!
+1720|Show me if you can. No hard feelings, okay?
+1721|Yako, the fox of the forest
+1722|Ha! It's been years since anyone knocked me down so politely.
+1723|What about those chains?
+1724|Some hunters put them on me. They wanted a fox for the fair.
+1725|I broke them. And I thought: if they're going to rattle, let them rattle when *I* want.
+1726|Poof! The forest flowers are turning gray. Let's go with them, Yako!
+1727|The fog is eating the forest leaf by leaf. If you're going after it, I know the shortcuts.
+1728|What about the toll?
+1729|The toll is paid. But I want to see how your story ends. That's why I'm coming.
+1730|Lucian joins the party. He brings his old *Dark Staff*.
+1731|Fwoo! In *Menu › Status* you choose who fights. And in the middle of a fight, the *Swap* button brings in whoever is resting.
+1732|The air smells of storm. A hooded man blocks the way into the mine.
+1733|Turn back. A prism sleeps down there that remembers *everything*. Nobody must wake it.
+1734|The fog comes from there. It's erasing people!
+1735|I know. That's why I'm here. I'm waiting for my turn.
+1736|Your turn… to forget?
+1737|There's something I did in Luminara. I see it every time I close my eyes.
+1738|The fog is going to erase that memory for me. I won't let you put it out before then.
+1739|The staff falls to the ground. So does the hood. Under it is a white-haired young man, trembling.
+1740|I drew the seal. The one that locked up the ánimas of Luminara.
+1741|They told me it was to protect them. I was good at drawing. I didn't ask.
+1742|And your ánima?
+1743|*Glimmer*, my own ánima, went quiet that day. They didn't lock her up. She just… stopped talking to me.
+1744|If you forget it, nobody will be able to fix it.
+1745|I'm not asking you not to hurt. I'm asking you to come.
+1746|Something crackles at the tip of the staff. A spark opens its wings, very slowly.
+1747|…It took you a long time to say that out loud.
+1748|Glimmer… Glimmer!
+1749|The gray cape crumbles like ash. Underneath, his clothes are white and blue.
+1750|My name is *Lucian*. I hadn't said it in a long time.
+1751|I know how the seal was made. Maybe I know how to undo it. Let me go with you.
+1752|A chain jingles among the trees. Someone has been following you.
+1753|Easy. If I wanted to rob you, you'd have no boots by now.
+1754|I'm *Yako*, from the forest of Velaria. The fog reached my trees, and you're the only ones walking toward it.
+1755|Poof! We want to come! We want to come!
+1756|Can you fight?
+1757|With these? I've been slipping out of chains all my life. Using them is easier.
+1758|A hooded man is waiting for you on the road. He doesn't raise his staff.
+1759|You put out the prism. I was hoping the fog would erase something for me. Now it can't.
+1760|Do you want to fight?
+1761|That's what I came for. But I'm tired.
+1762|I drew the seal that locked up the ánimas of Luminara. I wanted to forget it. It's more useful to remember it.
+1763|The hood falls. A winged spark lands on his staff.
+1764|At last.
+1765|My name is *Lucian*. If you'll have me, I want to help undo what I did.
+1766|There's a tree in my forest that remembers everyone who ever climbed it.
+1767|How do you know?
+1768|Because it leans over a little when they come back.
+1769|Bastian… Why do you let me walk behind you? I was the enemy.
+1770|Because you walk behind me. Enemies don't ask my permission to tie their boots.
+1771|…Thank you.
+1772|Hey, Lucian. Did you really draw a seal with *nobles* watching?
+1773|My hand was shaking. One line came out crooked.
+1774|What if that line is why Ilana was able to break it?
+1775|…I had never thought of that.
+1776|You're welcome. Good stories always have a crooked line.
+1777|Resting
+1778|Those who rest also gain experience and heal on their own. Ayla is always in the party.
+1779|Send to fight
+1780|{} leaves
+1781|Steel Sword
+1782|Rapier
+1783|Runic Blade
+1784|Solar Sword
+1785|Runic Katana
+1786|Flaming Greatsword
+1787|Hunting Bow
+1788|Recurve Bow
+1789|Elven Bow
+1790|Lunar Bow
+1791|Storm Bow
+1792|Arcane Crossbow
+1793|Knight's Spear
+1794|Halberd
+1795|Ceremonial Spear
+1796|Royal Trident
+1797|Lightning Spear
+1798|Shadow Glaive
+1799|Wooden Staff
+1800|Luminous Staff
+1801|Dark Staff
+1802|Staff of Lightning
+1803|Astral Scepter
+1804|Void Staff
+1805|Shackled Chains
+1806|Runic Chain
+1807|Mirage Chains
+1808|Golden Link Whip
+1809|Prismatic Shackles
+1810|Chain Scout
+1811|Steel Armor
+1812|Green Hunter
+1813|Light Mage
+1814|Dark Mage
+1815|Storm Breastplate
+1816|Void Armor
+1817|Switches magic to match the enemy's weakness
+1818|Also hits with {}
+1819|{}% critical hit
+1820|Breaks one extra shield
+1821|Recovers {}% of damage as HP
+1822|+{} EP per hit
+1823|Resists {}
+1824|{}{} · you have {}
+1825|Armory · {} of {}
+1826|Tap a piece to see what it does.
+1827|Not found
+1828|You don't have it yet
+1829|{}'s shop
+1830|Bronn's forge{}
+1831|, after the mine
+1832|floor {} of the Tower of Echoes, once the story is finished
+1833|Look for it at {}.
+1834|or at
+1835|It's in some chest along the way.
+1836|Game saved
+1837|Saved at {}
+1838|It also saves by itself while you play
+1839|Save
+1840|A little flame born from the last bonfire of its village. When summoned, it burns all enemies and breaks their shields.
+1841|A drop of lake that sings before the rain. When summoned, it heals the party and raises the fallen.
+1842|A sprout that travels on the wind and sees what others forget. When summoned, it lashes foes with wind and the party acts first next round.
+1844|{} · Lv {}
+1845|Spirit: none
+1846|Gives strength and a skill
+1847|: they trade places
+1848|You don't have any spirits yet. Weaken a wild one and use a Bond Crystal.
+1849|New spirit!
+1850|{} {} · {} of {}
+1851|Now it travels with {} and adds its voice to the music ♪
+1852|Lv {} · HP {}/{} · EP {}/{} · {}
+1853|Swap · who comes in?
+1854|{} comes in · who goes out?
+1855|{} acts right now
+1856|{} fights from the next round
+1857|{} comes in for {}
+1858|Swap!
+1859|The bench comes in!
+1860|{} joins the fight
+1861|{} is waiting for you!
+1862|Summon
+1863|Summon
+1865|Gray Ilana
+1866|Great Elder
+1867|Lady Valerius
+1868|Voracious Larva
+1869|A young Devourer. It eats light because nobody taught it to eat anything else.
+1870|Bite of Light
+1871|Purple Shriek
+1872|Captive Light
+1873|An ánima that spent years inside a lamp. It still flickers when it's scared.
+1874|Blue Flash
+1875|Flicker
+1876|Stained Glass
+1877|A piece of window that learned to defend its house.
+1878|Colored Splinter
+1879|Rain of Glass
+1880|Crystal Watchman
+1881|Armor with nobody inside. A locked-up ánima moves it.
+1882|Patrol Slash
+1883|Reflection
+1884|Essence Devourer
+1885|A beast of purple fog. It swallows the light of ánimas.
+1886|Purple Claw
+1887|Ember Breath
+1888|Swallow Light
+1889|GRRRAAAH!
+1890|Push the cage! Bulbon, plant your feet! Don't let go!
+1891|Fwoo! It's furious: now it attacks *twice* per round. Break its shield!
+1892|Balear
+1893|The spirit of catastrophes. They only ever called him to destroy.
+1894|Avalanche Blow
+1895|Ancient Storm
+1896|End of an Age
+1897|Why don't you run? *Everyone* runs.
+1898|Because you're not angry. You're lonely.
+1899|DON'T SAY THAT WORD!
+1900|Fwoo! Now he attacks *twice* per round!
+1901|Valerius
+1902|Ilana's cousin. He signed her banishment and took her room.
+1903|Courteous Thrust
+1904|Blinding Lamp
+1905|Squeeze an Ánima
+1906|Light more lamps! Squeeze the ones that are left!
+1907|Every time he strikes, a lamp goes out! He's *using up* ánimas!
+1908|Then let's finish this fast. Now he attacks *twice*.
+1909|He has ruled Luminara for eighty years. He no longer remembers why.
+1910|Decree
+1911|Crystal Hall
+1912|Final Decree
+1913|Crystal Way
+1914|Without us, this city will be left in the dark!
+1915|In the dark you can see the stars, old man.
+1916|Watch out! Now he attacks *twice* per round!
+1917|Ilana's Fog
+1918|All the forgetting Ilana took in so nobody else would suffer it.
+1919|Gray Embrace
+1920|Ancient Weeping
+1921|A Thousand Goodbyes
+1922|…It hurts… I won't let them go… If I let them go… they'll be forgotten again…
+1923|Ilana! You don't have to carry them alone!
+1924|Fwoo! She steals *names*! Use *Remember* to help each other.
+1925|Auron Cape
+1926|Stained-Glass Coat
+1927|Cassian's Coin
+1928|Balsa Amulet
+1929|Mirlo's Star
+1930|A stone house without a single crack. The Bulbon built other people's palaces for centuries. This one is theirs.
+1931|It smells of root bread. Three names are carved on the door, with room for more.
+1932|The school. The blackboard says: “Today we learn to write our names”.
+1933|The town workshop. There are more tools than walls.
+1934|Clean water, drawn from the stone. Your party regains its strength.
+1935|AURON. Below, carved by hand: “Here they threw us. Here we stayed”.
+1936|A stone gate covers the cave. The Bulbon raised it together.
+1937|Behind it there's a road to Luminara. But first we have to deal with the Devourer. Talk to *Grandpa Copper*, in the square.
+1938|Anchor stone
+1939|Grandpa Copper
+1940|Bram
+1941|Silas
+1942|Tila
+1943|Greda
+1944|The town bonfire. Kael says it has been burning since the day they arrived.
+1945|Bram's forge. There's no coal: the heat comes from his hands.
+1946|The old mine. At the entrance someone painted the word “Property”, then someone crossed it out in fury.
+1947|A statue without a face. At its foot it says: “To the one who carried the first stone. Nobody asked his name”.
+1948|Balear's Cave
+1949|Purple Quarry

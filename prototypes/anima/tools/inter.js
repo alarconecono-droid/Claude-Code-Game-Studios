@@ -1,0 +1,5 @@
+const {open}=require('./lib.js');(async()=>{const vp={width:+process.argv[2]||390,height:+process.argv[3]||844};const {b,p,errs}=await open('http://localhost:8123/prueba.html',{vp});const E=s=>p.evaluate(s=>__X.ev(s),s);
+await E(`(()=>{newGame();S.party=newParty().slice(0,3);S.flags={fin:1,lia:1,bas:1};S.mode='map';titleEl.classList.add('hide');setLevel('valle');placeP(14,100,'up');0})()`);
+const C={gala:[1,3],gala2:[2,9],ruido:[3,2],balso:[2,3],balso2:[2,10],roca:[8,8],concilio:[3,4],cartas:[9,2],silla:[12,3]};
+for(const k in C){await E(`(()=>{const L=INTER.map(q=>q[3]).flat(),i=L.findIndex(l=>l[2]&&l[2].c==='${k}'),l=L[i+${C[k][1]}];S.busy=true;say([[l[0],l[1],{...(l[2]||{}),c:'${k}'}]]);0})()`);await E(`SCN.ct=${C[k][0]};0`);await p.waitForTimeout(500);await p.evaluate(()=>document.querySelector('#dlg').onclick());await p.waitForTimeout(150);await p.screenshot({path:`cap/in_${k}.png`});await p.evaluate(()=>document.querySelector('#dlg').onclick());await p.waitForTimeout(150)}
+await E(`S.busy=false;0`);console.log(errs.filter(e=>!/Driver/.test(e)));await b.close()})()

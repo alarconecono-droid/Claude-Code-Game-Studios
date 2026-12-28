@@ -1,0 +1,1 @@
+i=0;P=;for g in $1; do i=$((i+1)); timeout 58 node tools/sim.js http://localhost:8123/prueba.html $g $2 1 > s$i.txt 2>&1 & P="$P $!"; done; wait $P; for j in $(seq $i); do grep gana s$j.txt; grep -m1 -E "ERR|colgado" s$j.txt; done; true

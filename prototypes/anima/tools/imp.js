@@ -1,0 +1,8 @@
+// tira de cuadros: argv: prefijo, nivel, arma, especies…   dibuja con la malla y mide el retroceso
+const {open}=require('./lib.js');(async()=>{const {b,p,errs}=await open('http://localhost:8123/prueba.html',{vp:{width:412,height:860}});const E=s=>p.evaluate(s=>__X.ev(s),s);const [,,pre,niv,arma,...sp]=process.argv;
+await E(`(()=>{Object.defineProperty(HQ,'q',{get(){return 2},set(){}});Object.defineProperty(HQ,'lig',{get(){return 0},set(){}});newGame();S.party=newParty().slice(0,3);S.party.forEach(h=>{h.lv=20;recalc(h);h.hp=h.maxhp=9999});S.flags={fin:1};S.mode='map';titleEl.classList.add('hide');setLevel('valle');placeP(14,100,'up');battle(${JSON.stringify(sp.map(s=>({sp:s,lv:9})))},{trainer:true,title:'x'});enemyTurn=async()=>{};0})()`);await p.waitForTimeout(4500);
+await p.evaluate(()=>{window.requestAnimationFrame=()=>0});await p.waitForTimeout(300);
+const paso=(n,dt)=>E(`(()=>{let m='';for(let i=0;i<${n};i++){if(B.stop>0)B.stop-=${dt};else S.t+=${dt};ctx.setTransform(DPR,0,0,DPR,0,0);drawBattle(${dt});REV.run();MALLA.vuelca()}return B.enemies.map(e=>Math.round(e.kx||0)).join()+' ox '+B.enemies.map(e=>Math.round(e.ox*10)/10).join()+' chispas '+(B.imp||[]).length})()`);
+await paso(2,.016);await E(`(()=>{B.pops=[];B.enemies.forEach((t,i)=>{const n=${niv==='x'?'[0,2,3][i]':niv};impacto(S.party[0],t,'${arma}',[38,146,512][i%3],n,{varios:1})});0})()`);
+const out=[];for(let i=0;i<7;i++){out.push(await paso([1,6,6,7,8,14,22][i],.0166));await p.screenshot({path:`cap/${pre}${i}.png`,clip:{x:0,y:50,width:290,height:420}})}
+console.log(pre,out.join(' | '),errs.filter(e=>!/Driver/.test(e)));await b.close()})()

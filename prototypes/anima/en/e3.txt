@@ -1,0 +1,493 @@
+900|They defeated the Hunter. Ilana gave the city a name, *Aurora*, and the fog parted.
+901|Nobody, the thief of names, received a name of its own. Mom remembered again. Ayla made it to dinner.
+902|What to do now
+903|Why:
+904|What has happened
+905|Who's who
+906|What beats what
+907|beats {}
+908|Burned
+909|Poison
+910|Slow
+911|Fragile
+912|Weak
+913|Blind
+914|Breathless
+916|Crowned Asp
+917|The gem on its brow holds the desert sun.
+918|Golden Bite
+919|Dracasp
+920|It stopped being a snake the day it roared.
+921|Solar Fang
+922|Ring of Fire
+923|Emberdrake
+924|Its tail is a torch. Keep it away from the hay.
+925|Burning Tail
+926|Volcarex
+927|Sleeps inside volcanoes to keep warm.
+928|Lava Claw
+929|Crystalgor
+930|It grows new crystals every time it wins a fight.
+931|Frozen Fist
+932|Glaciarch
+933|King of the deep ice. Speaks very slowly.
+934|Glacial Mace
+935|Crystal Shower
+936|Crystal Golem
+937|A rock from the mine that learned to walk.
+938|Rock Fist
+939|Crystal Flash
+940|Frost Wolf
+941|You only hear it once it's already behind you.
+942|Cold Fangs
+943|Frozen Howl
+944|Captive Kraken
+945|An octopus that moved into an amethyst box.
+946|Tentacle
+947|Black Ink
+948|Abyssal Eye
+949|It never blinks. You feel a bit sorry for it.
+950|Fixed Stare
+951|Tentacle Lashes
+952|Elder Ent
+953|Remembers the names of all the trees in the garden.
+954|Heavy Branch
+955|Roots
+956|Griffin
+957|Half eagle, half lion and completely proud.
+958|Dive
+959|Dragorio
+960|A young dragon. It collects spoons.
+961|Swipe
+962|Fire Breath
+963|Minotaur
+964|Got lost in the Clock District twenty years ago.
+965|Stomp
+966|Bone Knight
+967|Still guards a door that no longer exists.
+968|Ancient Slash
+969|Broken Oath
+970|Necromancer
+971|Calls the dead by name. They almost never answer.
+972|Violet Ray
+973|Rosa
+974|I make the best soup in town. So they tell me, I don't remember.
+975|If you see my grandson, tell him to eat.
+976|I remember! The secret was *cumin*.
+977|Gaston
+978|I'm the cook. Today there's stew.
+979|Yesterday too. And tomorrow, if nobody helps me with the list.
+980|Fermin
+981|I'm writing a song about you, Ayla.
+982|So far I only have “la, la, la”. Do you like it?
+983|I finished the song! It's four hours long. Do you have time?
+984|Zarco
+985|A fox doesn't need a map. He follows his nose.
+986|My nose says there are fire things in the *Crater*. Bring *water*.
+987|Lino
+988|I can jump really high. From up there I saw a light in the shrine.
+989|I didn't go near it. I'm a rabbit, not a fool.
+990|Violeta
+991|I make potions. This one smells like mint.
+992|That other one exploded. Don't touch it.
+993|Ramona
+994|The forest lent me these leaves for my hair.
+995|Even a *Thornling* calms down if you treat it well.
+996|Salvia
+997|I sell herbs for sleeping, for waking up and for coughs.
+998|Don't mix them.
+999|Bao
+1000|I meditate here every morning.
+1001|The trick with *Boost* is to wait. Save it and let it loose when the enemy is *broken*.
+1002|Misha
+1003|Water? Yuck. I came to the oasis for the shade.
+1004|Aquilon
+1005|From the air, the canyon looks like a crack in a plate.
+1006|*Sandasps* change a lot if you take care of them. I saw one with horns.
+1007|Corvo
+1008|Caw. I collect shiny things. This mine is my paradise.
+1009|There's a crystal golem in the Grotto. Slow, but it hits hard.
+1010|Leandro
+1011|I'm looking for my brother. He went into the mine and forgot to come out.
+1012|If you see a very confused lion, that's him.
+1013|Elian
+1014|We elves live a long time. That's why forgetting hurts me so much.
+1015|I still remember what this city was called. It's on the tip of my tongue.
+1016|*Aurora*! It was called Aurora!
+1017|Clara
+1018|I look after this refuge. The fog doesn't get in here.
+1019|Rest a little. Then carry on.
+1020|Hugo
+1021|This book was blank. Every night a word appears.
+1022|Last night the word was *Ayla*.
+1023|The book is full! It's the story of all of you.
+1024|Naiad
+1025|The water in this fountain keeps voices.
+1026|If you put your ear to it, someone is laughing.
+1027|Triton
+1028|I walked here from the sea. I got a little lost.
+1029|Watch out for the dragon in the field. It's young, and it bites.
+1030|A fruit stand. A sign says: “Take one and don't forget to pay”.
+1031|The fire crackles. It makes you want to stay.
+1032|A small chapel. Someone left a candle burning inside.
+1033|A statue at prayer. The moss made it a coat.
+1034|A notice board: “Lost cat. Answers to the name of… I don't remember”.
+1035|The door is hot. Better not to knock.
+1036|A huge stone cat. Someone left it a dish of milk.
+1037|Morga is cooking something purple. It bubbles and says “bloop”.
+1038|A round altar. The light in the center beats slowly.
+1039|An empty cage. Someone escaped. Good for them.
+1040|The statue holds a flame that doesn't burn.
+1041|The face of someone important. Nobody wrote down who.
+1042|Snow covers the roof. Nobody has cleared it in years.
+1043|The stone hums softly, as if searching for a word.
+1044|The castle is closed. A name is missing above the door.
+1045|A tidy house. Someone takes a nap every day at the same time.
+1046|Welcome to the tavern! I'm singing today. Sorry.
+1047|It smells of bread and apples.
+1048|The throne is empty. On its back, a name has been scratched out.
+1049|Fwoo… Whoever sat here doesn't remember either.
+1050|The well returns your voice one second late, as if it were thinking it over.
+1051|A door without a house. On the other side you can hear people having dinner.
+1052|The rock has a heartbeat. Inside, it's still daytime.
+1053|The banner of a noble family. Someone embroidered another, smaller name on top.
+1054|An awning from the old market. It still smells of bread.
+1055|There are coins at the bottom. Each one holds a wish nobody remembers making.
+1056|The water goes up instead of falling. Nobody has told it.
+1057|A little house the size of a cat. The door is locked from the inside.
+1058|A gazebo for two. Someone left the table set.
+1059|Nobody's home. On the table, a shopping list: “salt, thread, remember”.
+1060|The willow touches the water with the tips of its branches, as if checking whether it's cold.
+1061|The windmill turns by itself in the wind.
+1062|Anselmo
+1063|Beto, Beto, Beto! I say it every morning so I won't forget.
+1064|I told him he doesn't need to. But I like it.
+1065|Dad!
+1066|Beto! Your name is *Beto*! I remember now, son!
+1067|Yes, Dad! That's me!
+1068|Thank you so much, Ayla. Here, this is for you.
+1069|You receive Greater Potion ×3, Bond Crystal ×3, Elixir and 300 Lumens.
+1070|My son went to play in the forest and hasn't come back.
+1071|I don't remember his name. How am I going to call him?
+1072|The *Whispering Forest* is north of the windmill. The boy must be there.
+1073|I'm not lost. I'm waiting for my dad to call me.
+1074|Your dad is looking for you, but the fog erased your name from his memory.
+1075|Then I'll go and tell him. I have it written on my shoe.
+1076|My name is *Beto*. I'm running to the windmill!
+1077|Beto returns to the windmill
+1078|You can see the stars in this lake during the day. Really!
+1079|Maro
+1080|I've been fishing here for forty years. The water is so clear it looks like a mirror.
+1081|Yesterday I looked in it and didn't recognize my own face. It's the fog's fault.
+1082|Maro shares his fish soup. Your party regains its strength.
+1083|Nilda
+1084|I sell plants and potions. Do you need anything?
+1085|I like coming here to listen to the wind.
+1086|My teacher died years ago. I'm afraid the fog will make me forget her voice.
+1087|How did she speak?
+1088|She spoke slowly and with love. Thank you for asking. Now I remember her better.
+1089|A *Blizzard* lives to the east, a huge bird. If you beat it, maybe it will join you.
+1090|Teo
+1091|You again! I want a rematch!
+1092|All right, you won again.
+1093|You can hear voices in this forest. One said my name. It scared me!
+1094|To the east: Mirror Lake and Anselmo's windmill.
+1095|To the north: Whispering Forest.
+1096|Windy Hills.
+1097|Sleeping Crater. Fire spirits live here.
+1098|The wind leaves dewdrops in the fountain. Your party regains its strength.
+1099|A huge bird watches you from its nest. It's a very old Blizzard.
+1100|A fire lion sleeps on the ash. It's a Pyrofang.
+1101|Sleeping Crater
+1102|Windy Hills
+1103|Mirror Lake
+1104|Echo Ravine
+1105|Copper Oasis
+1106|Crystal Grotto
+1107|Sunken Gardens
+1108|Aurora, Clock District
+1109|Clock District
+1110|Field of Spheres
+1111|Zafir
+1112|Welcome to *Copper Oasis*! I'm Zafir, a merchant.
+1113|I used to sell maps of the Nameless City. One day they all went blank.
+1114|Do you remember anything about that city?
+1115|Yes: there's a stopped clock, and someone crying inside it.
+1116|But I still have things to sell. Want to see?
+1117|Dunia
+1118|I guard this caravan. The ravine to the north is dangerous. Show me you can handle it.
+1119|Good. You're ready.
+1120|There are good treasures in the ravine. Good luck.
+1121|Fresh water among copper stones. Your party regains its strength.
+1122|Copper Oasis. To the north: Echo Ravine.
+1123|The mountain is moving… It's a giant Petragor with crystals on its back!
+1124|Rui
+1125|Thank you for saving me. Now I can go home.
+1126|Someone at last! I'm Rui, a miner. The goblins locked me in here.
+1127|They held *Cassian* here too. He was in chains, and he still shared his bread with me.
+1128|Did he say anything?
+1129|That he had to get back to Ilana. He asked me to give this to whoever asked about him.
+1130|You receive Elixir and Ether ×3.
+1131|A fairy of light floats among the crystals. It's an Aurelia.
+1132|The clock is stopped at one minute to twelve.
+1133|Hear the clock? It works now. Thank you.
+1134|I'm a ghost. I know I used to repair clocks, but I forgot my name.
+1135|Could it be written somewhere in the city?
+1136|Maybe it's on one of the *three stones* with names.
+1137|Your name is *Isolde*. You were the clockmaker.
+1138|Isolde…
+1139|Isolde! Yes, that's me! I used to set the clock back so people could say goodbye.
+1140|The tower clock starts working again.
+1141|Take this, I don't need it anymore.
+1142|You receive Elixir ×2, Ánima Tear ×2, Bond Crystal ×3 and 400 Lumens.
+1143|The garden fountain still remembers how to flow. Your party regains its strength.
+1144|This is where we break the spheres when the ánima inside runs out.
+1145|That's horrible!
+1146|They sound like a sigh…
+1147|I've broken more than a thousand. I don't want to break any more.
+1148|Field of Spheres. Don't step on the glass.
+1149|A huge *Branchmaw*, half bear and half tree, is resting in the garden.
+1150|Your party regains all its strength.
+1151|The chest is empty.
+1152|You opened a chest: {}.
+1153|It's new gear! Equip it in *Menu › Gear*.
+1154|Welcome to the Rest House. We heal you here for free.
+1155|Ilse takes care of your party. Everyone regains their strength!
+1156|Ayla, how good to see you. Last night the *Gray Fog* reached us. It makes people forget.
+1157|First you forget small things. Then, names. The miller no longer remembers what his son is called.
+1158|Lia and Bastian went out last night to stop it and haven't come back. *Lia* went to Mirror Lake, to the *east*. *Bastian*, to the Green Path, to the *north*.
+1159|Look for *Lia* first. Going north alone is dangerous. If you get lost, follow the *golden arrow* at the top.
+1160|Take these *Bond Crystals*. Use them to befriend the wild spirits that live in the tall grass.
+1161|Each spirit that joins you can travel with one hero. It gives them more strength and a new skill.
+1162|When the three of you are together, go to the *Tide Shrine*, farther north. Nerea, its guardian, knows more about the fog.
+1163|Nerea uses water spirits, and water is weak to *plant*. Before you challenge her, get a *Thornling* on the Green Path.
+1164|Are you hurt? I'll heal you for free, whenever you like.
+1165|I sell potions and Bond Crystals! Come in, come in.
+1166|Want a tip? *Fire* beats plant. *Water* beats fire. *Plant* beats water.
+1167|And against *shadow*, use *wind* and *light*!
+1168|Breeze Village. To the north: Green Path. To the east: Mirror Lake.
+1169|Green Path. Wild spirits live in the tall grass.
+1170|Hi! I have spirits too. Let's have a friendly duel!
+1171|Phew! You fight really well as a team.
+1172|A tip: to beat Nerea, bring a *plant* spirit, like Thornling.
+1173|The Tide Shrine is to the north, along the path.
+1174|Tide Shrine. Guardian: Nerea.
+1175|The shrine spring glows. Your party regains its strength.
+1176|I'm a student of Nerea's. To see her, you have to beat me first.
+1177|Nerea is waiting for you by the altar.
+1178|Duro
+1179|I'm Nerea's last student. Let's see how long you can hold out!
+1180|You're as strong as a mountain. Go ahead.
+1181|Remember: against water, use *plant*.
+1182|I'm *Nerea*, guardian of this shrine. The fog is scaring my spirits too.
+1183|It's very dangerous farther north. I'll only let you pass if you beat me in a duel.
+1184|You won. You three truly look after each other. You may continue.
+1185|You receive the *Tide Seal*.
+1186|Show this seal to *Brann* and he'll open the north gate for you. Take this Tide Pearl as well.
+1187|One more thing: the night the fog appeared, I felt someone asking for *help*. I don't think it's an attack.
+1188|Ayla! I found you at last! It's your *mom*. She asked me whose house she's living in. Go and see her!
+1189|To the north, past Ash Pass, is the Hollow Forest. Its Guardian has become dangerous.
+1190|Ash Pass. Beware: Gray Fog.
+1191|Ivo
+1192|I've just come from the Hollow Forest, and it's very dangerous. If you can't beat me, don't go.
+1193|Good, you're ready. Find a *light* spirit, like Wisplight. Light hurts the fog.
+1194|Wisplight lives in the tall grass around here. It's hard to find, but it helps a lot.
+1195|One last spring before the shrine. Your party regains its strength.
+1196|Take good care of each other, Ayla.
+1197|Halt. *Ash Pass* is to the north. There's a lot of fog and the spirits are dangerous.
+1198|Only those with the *Tide Seal* may pass. You get it from *Nerea*, the guardian of this shrine.
+1199|I see you have the Tide Seal. Go ahead, Ayla.
+1200|The gate opens
+1203|Round
+1204|Lv {}
+1205|Bond
+1206|{} · tap an enemy
+1207|HP {}% · {}{}
+1208|Shield {}
+1209|· Weak: {}
+1210|{} · choose an ally
+1211|BROKEN!
+1212|EFFECTIVE!
+1213|WEAK POINT!
+1214|Resists
+1215|Critical!
+1216|{} has bonded with you!
+1217|It broke free!
+1218|{}'s turn
+1219|Attack
+1220|Skills
+1221|{} in bag
+1222|Defend
+1223|Damage ½
+1224|Returns a stolen word
+1225|Swap
+1226|Already used
+1227|Bring in someone else
+1228|Flee
+1229|Escape
+1230|Boost {}{}
+1231|More hits
+1232|No points
+1233|Duo
+1234|Choose a partner
+1235|Summon {}
+1236|Can't remember their own name
+1237|The bond is full!
+1238|Bond {}%
+1239|Team attack
+1240|Run!
+1241|You escaped!
+1242|You couldn't escape!
+1243|Only with wild spirits
+1244|Bond
+1245|An Echo has no bond to offer
+1246|{} throws a crystal
+1247|{} defends
+1248|Defense
+1249|{}'s skills
+1250|{} EP · {}{}
+1251|· from {}
+1252|Haste!
+1253|Dodge!
+1254|Miss!
+1255|EP −{}
+1256|Guardian Nerea
+1257|Duel of bonds!
+1258|Wild spirit!
+1259|Surprise! You strike first
+1260|Shield restored
+1261|Defeat
+1262|Tap anywhere to continue
+1263|Victory!
+1264|Experience gained:
+1265|reaches level {}
+1266|reaches level {} while resting
+1267|You have
+1268|points to spend in Menu › Build
+1269|The party catches its breath: recovers some health
+1270|The party rests: recovers all its health
+1271|joined your team
+1272|See it in Menu › Spirits
+1273|Continue
+1274|The party fell, but you don't lose anything.
+1275|What do you want to do?
+1276|Try again
+1277|With full health and energy.
+1278|Go to a safe place
+1279|You heal up and can train or shop before coming back.
+1280|Try with gentle bosses
+1281|They hit softer. You can change it in Menu › Settings.
+1283|Lv {} · {}
+1284|Could not save. Copy your code in Settings
+1285|You already have a saved game. Start another one from the beginning?
+1286|Your game stays as it is.
+1287|Start over
+1288|The current game is kept separately. You can recover it from the title screen.
+1289|Your game could not be backed up. If you start over, it will be lost.
+1290|Nothing changes.
+1291|Start over anyway
+1292|The current game is lost.
+1293|ÁNIMA
+1294|Echoes of the Bond
+1295|A fog is erasing people's memories. Ayla has until dinnertime to save her mom's.
+1296|New game
+1297|Recover with a code
+1298|Based on the novel “La Arquitecta de la Singularidad”
+1299|Additional art: Hyptosis (CC-BY 3.0, OpenGameArt) · Animated monsters: Luiz Melo (CC0) · Gallery sprites: SpriteGen · Creatures: sculpted in 3D for this game
+1300|Return to the previous game
+1301|Return to the previous game?
+1302|No, continue with this one
+1303|Yes, recover it
+1304|The current one is kept separately.
+1305|That game could not be opened
+1306|Your game could not be opened. We did not delete it: it is still saved in this browser.
+1307|Got it
+1308|Reload the page to try again.
+1309|The End
+1310|Nobody dines alone in Velaria
+1311|You found your friends, a city recovered its name and {} got to use one for the first time. You finished with the party at level {}, {} of {} spirits bonded and {} of 3 names recovered. {}
+1312|The story doesn't end here. Keep exploring: a letter from Ilana will arrive soon.
+1313|Keep exploring
+1314|You can keep capturing spirits to complete the Spirit Log
+1315|You gave up memories in exchange for strength.
+1316|You kept all your memories.
+1319|Perfect block!
+1320|Good guard!
+1321|Perfect!
+1322|Good!
+1324|Tap to guard when they meet!
+1325|Tap when the circles meet!
+1326|Auto
+1327|Battle speed
+1328|Auto battle
+1329|Auto: everyone repeats their last order
+1330|Auto paused: someone is in danger
+1331|Scalding Steam
+1332|Fire Whirl
+1333|Ondalia Storm
+1334|Yes
+1335|No
+1336|Battle
+1337|Back up your game
+1338|Your game is stored only in this browser. Copy this code and keep it in your notes: use it to recover your game or continue on another phone.
+1339|Create code
+1340|Use a code
+1341|Your code appears here. To recover a game, paste the code here and tap “Use a code”.
+1342|Timed taps
+1343|Tap when the circles meet: you hit harder or take less damage. If you turn this off, battles work the same as before.
+1344|Trace the seal
+1345|When you summon your ánima, draw its symbol with your finger. If you do it well, it hits or heals more. If you don't trace it, you lose nothing.
+1346|Gentle bosses
+1347|Story bosses hit softer. You can change this whenever you want.
+1348|Companions on the map
+1349|Your friends walk behind Ayla.
+1350|Smooth mode
+1351|Turns off mesh and cloth and draws at a lower resolution. Use it if the game is slow or your phone gets hot.
+1352|Less shaking
+1353|The screen barely shakes when hits land.
+1354|Fast battles
+1355|Everything runs at double speed. You can also change it with the ×1 button during a fight.
+1356|The Lost Kite
+1357|Pim's kite flew east, toward the Whispering Forest.
+1358|My kite flew away! My grandpa made it with *my name* written on it.
+1359|It went toward the forest to the east. Will you help me?
+1360|My kite! Look, it says “Pim” here. Now I'll never forget it.
+1361|Herbs for the Soup
+1362|Gather 3 bunches of herbs near Mirror Lake.
+1363|Your mom asked me for herbs for her soup. Well… she asked me three times.
+1364|Will you bring me *three bunches*? They grow near the lake.
+1365|Perfect. When she smells the soup, maybe she'll remember everything for a little longer.
+1366|The Furious Wave
+1367|A Squallet tangled in an old net won't let anyone fish. It's by the lake.
+1368|There's a furious *Squallet* on the shore. I think it got tangled in one of my nets.
+1369|Don't hurt it more than you have to, okay? It's just scared.
+1370|I saw it swimming free. From today on I'll pick up my nets, fisherman's promise.
+1371|The Letter in Pieces
+1372|The wind scattered 3 pages across the Windy Hills.
+1373|I wrote a letter so I wouldn't forget my sister. The wind took it.
+1374|There are *three pages*. Without them I can't even remember her voice.
+1375|“Dear Alma”… Alma! That's my sister's name!
+1376|Fwoo… I've got some fog in my eye.
+1377|The Caravan Route
+1378|Defeat 3 Sandasps in Ocher Canyon or Echo Ravine.
+1379|The *Sandasps* have closed the route. My camels won't even go outside.
+1380|If you clear out *three*, we'll have a market again.
+1381|The first caravan got through! They bring dates, cloth and gossip.
+1382|Flowers That Never Wither
+1383|Find 3 copper flowers in the Oasis.
+1384|*Copper flowers* grow in the oasis. They say they hold the scent of what you love most.
+1385|Bring me *three* and I'll make you something good.
+1386|They smell like… bread. The bread from my home. Thank you, child.
+1387|Rui's Lantern
+1388|His lantern is still in the Crystal Grotto, to the north.
+1389|I left my lantern in the grotto and ran. It was my dad's.
+1390|It's to the *north*. I don't dare go down without it.
+1391|It still shines. My dad used to say: “As long as there's light, there's a way back”.
+1392|A Portrait Without Faces
+1393|Clara's portrait was lost on Twilight Moor.
+1394|I had a portrait of my family. The fog erased their faces.
+1395|I dropped it on the moor, out of pure fear. Will you look for it for me?
+1396|The faces… they're coming back! That's my son. Look how he was laughing.
+1397|{} Lumens
+1398|I'll do it
+1399|Not now

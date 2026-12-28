@@ -1,0 +1,3 @@
+const {open}=require('./lib.js');const fs=require('fs');(async()=>{const {b,p}=await open('http://localhost:8123/prueba.html');
+const L=process.argv[2].split(','),d=+process.argv[3],k=+process.argv[4]||2;
+const u=await p.evaluate(([L,d,k])=>__X.ev(`(()=>{const L=${JSON.stringify(L)},c=mk(8*130*${k},L.length*2*172*${k}),g=c.getContext('2d');g.imageSmoothingEnabled=false;g.fillStyle='#577';g.fillRect(0,0,9999,9999);L.forEach((n,r)=>{const A=NPF[n][${d}].todo;for(let i=1;i<A.length;i++){const j=i-1,s=A[i];g.drawImage(s,(j%8)*130*${k},(r*2+(j>>3))*172*${k},s.width*${k},s.height*${k})}});return c.toDataURL()})()`),[L,d,k]);fs.writeFileSync('cap/'+(process.argv[5]||'h5')+'.png',Buffer.from(u.split(',')[1],'base64'));await b.close()})()

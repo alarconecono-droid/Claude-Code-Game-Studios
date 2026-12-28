@@ -1,0 +1,1 @@
+const {open}=require('./lib.js');(async()=>{const {b,p}=await open('http://localhost:8123/prueba.html',{});console.log(await p.evaluate(()=>{const L=__X.LV();let o='';for(const l in L){o+='\n## '+l+' '+L[l].w+'x'+L[l].h+': '+L[l].ent.filter(e=>e.kind==='npc').map(e=>e.name+(e.trainer?'(T)':'')+(e.pat?'(p)':'')+'@'+e.x+','+e.y).join(' ')}return o}));await b.close()})()

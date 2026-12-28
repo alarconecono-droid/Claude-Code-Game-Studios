@@ -1,0 +1,37 @@
+/* ================= IDIOMA: el juego guarda y compara en español; aquí solo se traduce lo que se ve ================= */
+var LANG='es',TRD=null;const TRP=[],TRC=new Map(),TRL=new Map(),TRF=new Set(),H1='\u0001',LET=/[A-Za-zÁÉÍÓÚÑáéíóúñü¡¿«»]/;
+const trCarga=()=>TRD?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='en.js';s.onload=()=>{const D=window.ANIMA_EN;if(!D)return no();TRD=new Map();for(const k in D){const v=D[k];TRD.set(k,v);TRL.set(k.toLowerCase(),v.toLowerCase());if(k.includes('*')&&!TRD.has(k.replace(/\*/g,'')))TRD.set(k.replace(/\*/g,''),v.replace(/\*/g,''));
+  if(k.includes(H1)){for(const[a,b]of k.includes('*')?[[k,v],[k.replace(/\*/g,''),v.replace(/\*/g,'')]]:[[k,v]]){const L=a.split(H1),lit=L.join('');TRP.push({re:new RegExp('^'+L.map(q=>q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('([\\s\\S]*?)')+'$'),i:L[0],f:L[L.length-1],n:(lit.match(/[A-Za-zÁÉÍÓÚÑáéíóúñü]/g)||[]).length,v:b.split(H1)})}}}
+  TRP.sort((a,b)=>b.n-a.n);ok()};s.onerror=()=>{s.remove();no()};document.head.append(s)});
+/* traduce un trozo ya recortado; null si no lo conoce */
+function trN(s,p=0){if(!/[A-Za-zÁÉÍÓÚÑáéíóúñü]/.test(s))return s.replace(/[¡¿]/g,'').replace(/«/g,'“').replace(/»/g,'”');let v=TRD.get(s);if(v!==undefined)return v;if(p>4)return null;if(s.length>6&&s===s.toLowerCase()&&(v=TRL.get(s)))return v;
+ {const m=/^([◆★☆♪▸▾→●·•✦+−–-]+\s*)(.+)$/su.exec(s);if(m){v=trN(m[2],p+1);if(v!==null)return m[1]+v}}
+ for(const P of TRP){if(!s.startsWith(P.i)||!s.endsWith(P.f))continue;if(!P.n&&!/[^\s\u0001]/.test(P.v.join('')))continue;const m=P.re.exec(s);if(!m)continue;const h=[];let mal=0;
+  for(let i=1;i<m.length;i++){const q=m[i],t=q.trim();if(!t){h.push(q);continue}const r=trN(t,p+1);if(r===null){if(P.n<14||t.length>40){mal=1;break}TRF.add(t)}h.push(q.replace(t,()=>r===null?t:r))}
+  if(mal)continue;return P.v.map((q,i)=>q+(h[i]??'')).join('')}
+ /* listas y remates: «Fuego · Viento», «Ayla, Lía y Bastián», «Poción ×2» */
+ let m=/^(.*?\S)(\s*[×x+−]\s*\d+%?)$/.exec(s);if(m){v=trN(m[1],p+1);if(v!==null)return v+m[2]}
+ for(const[a,b]of[[' · ',' · '],['. ','. '],[': ',': '],[', ',', '],[' y ',' and '],[' + ',' + '],['/','/'],[' (',' ('],[' ',' ']]){if(!s.includes(a))continue;if(a===' '&&s.length>42)continue;const L=s.split(a),o=[];for(const q of L){const t=q.trim(),r=t?trN(t,p+(a===' '?4:1)):'';if(r===null){o.length=0;break}o.push(q.replace(t,()=>r))}if(o.length===L.length)return o.join(b)}
+ m=/^([^\p{L}\d]*)(.*?)([^\p{L}\d]*)$/su.exec(s);if(m&&(m[1]||m[3])&&m[2]!==s&&m[2]){v=trN(m[2],p+1);if(v!==null)return m[1].replace('«','“')+v+m[3].replace('»','”').replace('¿','').replace('¡','')}
+ return null}
+function TR(s){if(LANG==='es'||!TRD||s==null)return s;s=String(s);if(!LET.test(s))return s;let v=TRC.get(s);if(v!==undefined)return v;const n=s.replace(/\s+/g,' ').trim(),r=trN(n);if(r===null)TRF.add(n);v=r===null?s:!r?r:(/^\s/.test(s)?' ':'')+r+(/\s$/.test(s)?' ':'');if(TRC.size>6000)TRC.clear();TRC.set(s,v);return v}
+/* página: cada texto recuerda su original para poder volver */
+const TRO=new WeakMap(),TRAT=['aria-label','title','alt','placeholder'],trNo=e=>!e||e.closest('script,style,textarea,.noTR,#dlg .tx');
+const trTxt=n=>{const v=n.nodeValue,o=TRO.get(n);if(o&&o[1]===v)return;if(!LET.test(v)||trNo(n.parentElement))return;const t=TR(v);if(t!==v){TRO.set(n,[v,t]);n.nodeValue=t}};
+const trAtr=e=>{if(e.closest('.noTR'))return;for(const a of TRAT){const v=e.getAttribute(a);if(!v)continue;const o=TRO.get(e)||{};if(o[a]&&o[a][1]===v)continue;const t=TR(v);if(t!==v){o[a]=[v,t];TRO.set(e,o);e.setAttribute(a,t)}}};
+const trVe=n=>{if(n.nodeType===3)return trTxt(n);if(n.nodeType!==1)return;trAtr(n);const w=document.createTreeWalker(n,5);let q;while(q=w.nextNode())q.nodeType===3?trTxt(q):trAtr(q)};
+const trMO=new MutationObserver(L=>{for(const m of L){if(m.type==='childList')m.addedNodes.forEach(trVe);else if(m.type==='characterData')trTxt(m.target);else trAtr(m.target)}});
+for(const f of['fillText','strokeText','measureText']){const P=CanvasRenderingContext2D.prototype,_f=P[f];P[f]=function(t,...r){return _f.call(this,LANG==='es'?t:TR(t),...r)}}
+async function ponIdioma(l,g=1){if(l!=='es'){try{await trCarga()}catch(e){if(g)banner('No se pudo cargar el inglés / Could not load English',2600,'toast');return false}}
+ trMO.disconnect();LANG=l;document.documentElement.lang=l;
+ if(l==='es'){const w=document.createTreeWalker(document.body,5);let q;while(q=w.nextNode()){const o=TRO.get(q);if(!o)continue;if(q.nodeType===3){if(o[1]===q.nodeValue)q.nodeValue=o[0]}else for(const a in o)if(q.getAttribute(a)===o[a][1])q.setAttribute(a,o[a][0]);TRO.delete(q)}}
+ else{trVe(document.body);trMO.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:TRAT})}
+ document.querySelectorAll('.idi button').forEach(b=>{const on=b.dataset.idi===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ if(g){PREF.idi=l;guardaPref()}return true}
+const idiHTML=()=>`<div class="idi noTR" role="group" aria-label="Idioma / Language">${[['es','Español'],['en','English']].map(([k,n])=>`<button data-idi="${k}" lang="${k}" class="${LANG===k?'on':''}" aria-pressed="${LANG===k}">${n}</button>`).join('')}</div>`;
+document.addEventListener('click',async e=>{const b=e.target.closest('.idi button');if(!b)return;e.stopPropagation();const d=b.closest('#elige');if(!d){Snd.init();Snd.sel()}else if(d.dataset.ya)return;else d.dataset.ya=1;const ok=await ponIdioma(b.dataset.idi);if(!d)return;if(ok)d.remove();else delete d.dataset.ya},true);
+{const _t=showTitle;showTitle=function(){const r=_t(),b=titleEl.querySelector('.tbtns');if(b)b.insertAdjacentHTML('beforebegin',idiHTML());return r}}
+{const st=document.createElement('style');st.textContent=`.idi{display:inline-flex;margin:0 auto 14px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:rgba(12,14,28,.82);align-self:center}.idi button{min-height:44px;min-width:104px;padding:0 18px;border:0;background:none;color:#e6dcc4;font:700 16px 'Alegreya Sans',sans-serif;cursor:pointer}.idi button.on{background:linear-gradient(180deg,#f0d58c,#c99a42);color:#1d1408}.idi button:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+#elige{position:absolute;inset:0;z-index:70;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:radial-gradient(circle at 50% 38%,#1c2446,#0b0f1e 70%);color:#f4ecd6;text-align:center;padding:24px}#elige h2{font:700 24px 'Cinzel',serif;color:#e9cb7e;margin:0}#elige p{margin:0 0 20px;font-size:17px;color:#cfc6b2}#elige .idi{flex-direction:column;gap:12px;border:0;background:none;overflow:visible}#elige .idi button{min-width:220px;min-height:56px;font-size:20px;border:1px solid var(--line);border-radius:28px;background:rgba(20,26,50,.9);color:#f4ecd6}#elige .idi button:hover,#elige .idi button:focus-visible{background:linear-gradient(180deg,#f0d58c,#c99a42);color:#1d1408}`;document.head.append(st)}
+/* primera vez: se pregunta antes de empezar; quien ya jugaba sigue en español y puede cambiarlo en la portada o en Ajustes */
+if(PREF.idi==='en')ponIdioma('en',0);else if(!PREF.idi&&!hasSave()){const d=document.createElement('div');d.id='elige';d.className='noTR';d.innerHTML=`<h2>Elige tu idioma</h2><p lang="en">Choose your language</p>${idiHTML()}`;d.querySelectorAll('.on').forEach(b=>{b.classList.remove('on');b.removeAttribute('aria-pressed')});G.append(d)}

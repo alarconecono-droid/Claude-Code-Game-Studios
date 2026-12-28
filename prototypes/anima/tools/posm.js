@@ -1,0 +1,6 @@
+const {open}=require('./lib.js');(async()=>{const W=+process.argv[2]||390,H=+process.argv[3]||844;const {b,p,errs}=await open('http://localhost:8123/prueba.html',{vp:{width:W,height:H}});const E=s=>p.evaluate(s=>__X.ev(s),s);let i=0;const f=()=>p.screenshot({path:`cap/pm${W}_${i++}.png`});
+console.log(await E(`JSON.stringify(Object.keys(POSE).map(k=>[k,POSE[k].length,POSE[k][0].n.length]))`));
+await E(`(()=>{newGame();S.party=newParty().slice(0,3);S.party.forEach(h=>{h.lv=20;recalc(h);h.hp=h.maxhp});S.flags={fin:1,lia:1,bas:1,cap2:1,aurora:1};S.mode='map';titleEl.classList.add('hide');setLevel('valle');placeP(18,111,'left');0})()`);
+await p.waitForTimeout(400);await E('QUI=S.t-10;0');await p.waitForTimeout(250);await f();await E('QUI=S.t-30;0');await p.waitForTimeout(200);await f();
+await E(`S.busy=true;say([['Ayla','No quiero que me olvide.',{e:'sad'}]]).then(()=>S.busy=false);0`);await p.waitForTimeout(700);await f();for(let k=0;k<3;k++){await p.evaluate(()=>{const d=document.querySelector('#dlg');d.onclick&&d.onclick()});await p.waitForTimeout(150)}
+await E('S.mode="map";P.moving=false;0');await E(`S.busy=true;say([['Ayla','¡Lo logramos!',{e:'happy'}]]);0`);await p.waitForTimeout(500);await f();await p.waitForTimeout(1200);await f();console.log(errs);await b.close()})()

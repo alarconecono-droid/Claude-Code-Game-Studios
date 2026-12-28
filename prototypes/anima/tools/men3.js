@@ -1,0 +1,3 @@
+const {open}=require('./lib.js');(async()=>{const {b,p,errs}=await open('http://localhost:8123/prueba.html',{vp:{width:412,height:860}});const E=s=>p.evaluate(s=>__X.ev(s),s);
+const l=await E(`(()=>{newGame();S.party=newParty().slice(0,3);S.flags={fin:1};S.mode='map';titleEl.classList.add('hide');for(const k in LV)if(LV[k].ent.find(e=>e.name==='Engullidor')){setLevel(k);placeP(25,37,'up');showMapUI(true);const e=LV[k].ent.find(e=>e.name==='Engullidor');return k+' '+e.u}})()`);console.log(l);await p.waitForTimeout(3500);await p.screenshot({path:'cap/m2.png'});
+console.log(errs.filter(e=>!/Driver/.test(e)));await b.close()})()

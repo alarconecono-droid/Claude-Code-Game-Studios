@@ -1,0 +1,5 @@
+const {open}=require('./lib.js');(async()=>{const {b,p,errs}=await open('http://localhost:8123/prueba.html');const E=s=>p.evaluate(s=>__X.ev(s),s);
+console.log(await E(`JSON.stringify([ENCS.filter(q=>!q.cap).length,Object.keys(ENCR).length,ENCS.filter(q=>!q.cap&&!ENCR[q.id]).map(q=>q.id),Object.keys(ENCR).filter(k=>ENCR[k].m&&!(ENCS.find(q=>q.id===k)||{}).c)])`));
+/* escena a mitad: se dispara una sola vez, en el segundo objeto */
+await E(`(()=>{newGame();S.party=newParty().slice(0,3);S.flags={fin:1,lia:1,bas:1};S.mode='map';titleEl.classList.add('hide');setLevel('valle');window.__m=[];const s0=sayOne;sayOne=async(n,t)=>{__m.push(t.slice(0,40))};0})()`);
+await E(`(async()=>{const q=ENCS.find(q=>q.id==='hojas');window.__o='';try{const F=ENT.filter(e=>e.kind==='encargo'&&e.q&&e.q.id==='hojas');encF().hojas={n:0,g:[]};for(const e of F.slice(0,3)){await runTalk(e);__m.push('---')}__o=F.length}catch(e){__o=e.message}})();0`);await p.waitForTimeout(1500);console.log(await E('JSON.stringify([__o,__m])'));console.log(errs.filter(e=>!/Driver/.test(e)));await b.close()})()

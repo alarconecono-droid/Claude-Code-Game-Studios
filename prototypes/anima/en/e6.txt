@@ -1,0 +1,412 @@
+2460|Dad answered the letter. It's three words: “Proud. Come back. Soon”. For him, that's a novel.
+2461|Take Lady Valerius's flowers to Ilana, in Aurora.
+2462|Flowers? From my mother? …They're *bellflowers*.
+2463|When I was little I used to pick them from the garden and she'd scold me. But she never threw them away. I'd find them dried, inside her books.
+2464|Tell her to come for tea. And to bring the books.
+2465|Today I have to say “hello” again. It goes better with flowers.
+2466|Will you take them to *Ilana*? I'll… follow behind. Give me ten steps.
+2467|The books? She knew about the books?
+2468|…I'm going to need a handkerchief. It's allergies.
+2469|A Tiny Noise
+2470|Gather 3 little bells in the gardens of Aurora.
+2471|Ilana wakes up at night. She thinks she's back on the seal.
+2472|I want to hang *three little bells* in her window. So the first thing she hears is… a kind noise.
+2473|Last night the wind blew. She didn't wake up. *I did*. I stayed up listening.
+2474|Have you talked to *{}* yet? Look in {}.
+2475|Now I light candles. It takes three times as long. They pay me the same. *I'm happy*.
+2476|All my life I climbed up to the lamps looking down. Today I looked up.
+2477|I'm the lamplighter. They told me there was gas inside. Gas doesn't cry at night.
+2478|Did you know the stars were there the WHOLE time?
+2479|If you count the lamps, there's always one more than yesterday.
+2480|And one neighbor less.
+2481|I canceled the ball. We're having dinner in the street, by candlelight. Bring a chair.
+2482|On High Avenue nobody asks where the light comes from. It's bad manners.
+2483|I asked once. They never invited me again.
+2484|I turned in my uniform. I kept the boots, they're good ones.
+2485|I haven't seen you. And if I haven't seen you, I don't have to arrest you.
+2486|*Valerius* is to the north, in front of the gardens. I didn't tell you that either.
+2487|I work in Lady Valerius's infirmary. I carry buckets. Nobody applauds me. It's fine that way.
+2488|Cassian is free? I… I locked that cell. Tell him I'm sorry. No, wait. *I'll tell him myself*.
+2489|Yes, I'm the *Hunter* from Aurora. My name is Dario. I hadn't said my name in years.
+2490|Ilana helped us without knowing us. And now she's the one forgetting.
+2491|We're no good at leaving people behind.
+2492|Fwoo! We're terrible at it!
+2493|They built these houses and nobody ever thanked them.
+2494|Then let's say thank you.
+2495|Bastian leaves a coin at the door. A boy runs to give it back: “You dropped this”.
+2496|I saw the stain on her hand. She signaled me to keep quiet. And I did.
+2497|You kept her secret.
+2498|No. *I left her alone with it*. It's not the same.
+2499|I know that light. The third one on the left. It used to be a river.
+2500|Can you talk to it?
+2501|I told it to hold on. That today *there are many of us*.
+2502|She lied to her to save her. Is that love or cowardice?
+2503|My mom would say both things fit on the same plate.
+2504|Your mom would say “eat first, then argue”.
+2505|Thank you for coming for her.
+2506|She came for us first.
+2507|Yes. That sounds like her.
+2508|Ayla, what now?
+2509|And after that?
+2510|Don't keep a secret that's hurting someone else, Ayla. That's not discretion. That's leaving them alone.
+2511|You're going to Luminara? Take potions. And bring back news, it never expires.
+2512|Is it true that a *giant monster* had dinner at your house? And washed the dishes?
+2513|Ever since the lady from Luminara arrived, there's a line outside your house. She even heals calluses!
+2514|You put out the seal I helped build. Thank you. I couldn't have done it.
+2515|Last night hundreds of lights passed over Aurora. One of them waved at me. I think I knew it.
+2516|The tide brought in a coin from Luminara. I sent it back. Things deserve to go home too.
+2517|A week later a letter arrived: *Ilana* went alone to Luminara to rescue Cassian, and her letters come blank.
+2518|Elara explained Ilana's secret: each memory she gives back costs her one of her own. *The fog stays inside her*.
+2519|In *Auron*, the Bulbon lit three anchor stones and trapped the Essence Devourer.
+2520|*Balear*, the spirit of catastrophes, was only lonely. Now he's a friend of the party.
+2521|In *Luminara*, the lamps are locked-up ánimas. The Great Elder is using Ilana as a source of light.
+2522|*Lady Valerius* confessed that she threw her daughter out to save her. She handed over the palace key.
+2523|Balear made noise and the party got *Cassian* out of his cell.
+2524|With everyone's memories, Ilana knew who she was again.
+2525|The lamps went out, the ánimas went home and there was dinner for everyone.
+2526|A noble girl who broke the seal by accident. She calms the fog, but the fog stays inside her.
+2527|Ilana's guardian since she was a child. He let himself be caught so she could escape.
+2528|Ilana's ánima. He lives in her brooch. He talks like a king because he was one.
+2529|Leader of Auron. He doesn't trust nobles, and he has his reasons.
+2530|Blacksmith of Auron. He melts metal with his hands.
+2531|Reader of Auron. He listens to what objects remember.
+2532|Copper's granddaughter. She tells stories to stones.
+2533|Spirit of catastrophes. In truth, he was lonely.
+2534|Lookout of Luminara. She listens to the wind and helps those who run away.
+2535|Ilana's cousin. He signed her banishment.
+2536|Ilana's mom. She threw her out to save her. Her ánima heals.
+2537|Once the Fire Hunter. Now he's looking for a way to repair what he did.
+2538|Leader of the nobles. He has been locking up ánimas for eighty years.
+2539|*Ánima*: the spirit that stays with a person all their life. It keeps their memories and feelings.
+2540|*Gray Fog*: it's made of ánimas who forgot who they were. Where it touches, people forget names and memories.
+2541|*Seal*: a lock of light made by the mages of Luminara. It held ánimas so their strength could be used.
+2542|*Hunters*: soldiers of the nobles of Luminara. They trap ánimas in glass jars.
+2543|*Luminara*: the city of the nobles, far to the north. It shines at night because it uses the light of ánimas.
+2544|*Bulbon*: strong people born without ánimas. The nobles forced them to work in the mines.
+2545|Read the latest conversations again
+2546|*So far…* {}
+2547|Ilana wrote. A *whole* letter, with a postscript and everything.
+2548|She says her mom makes the soup by herself now. It comes out too salty. They eat it anyway.
+2549|Remastered ground
+2550|Grass whose blades part as you walk, soft shores and textured stone.
+2551|Sculpted mesh
+2552|Characters, creatures and objects with real volume.
+2553|Cloth simulation
+2554|Capes, dresses and hair that move with the wind.
+2555|Procedural noise
+2556|Natural detail on the ground and film grain.
+2557|Soft shadows
+2558|Shadows with blurred edges and darkness in the corners.
+2559|Particle system
+2560|Pollen, leaves, snow, sand, embers and dust as you walk.
+2561|Subsurface scattering
+2562|Light passes through skin, leaves and ánimas.
+2563|Reflections
+2564|Rippling water, wet stone and shining metal.
+2565|Volumetric fog
+2566|Mist with depth and sunbeams.
+2567|Glow
+2568|A soft halo around lights.
+2569|Tone mapping
+2570|Cinematic color that adapts to the light of each place.
+2571|Graphics effects
+2572|The effects are paused so the game runs smoothly on this device.
+2573|Smooth mode: only glow, tone mapping, noise and particles stay on.
+2574|To run smoothly, mesh, cloth and the new ground are paused on this device.
+2575|Turn on the sound to hear them sing.
+2576|Each spirit has its own voice.
+2577|Together, they are your song.
+2578|Trace the seal
+2580|Trace {}'s seal
+2581|Follow the light with your finger
+2582|Perfect bond!
+2583|Good tracing!
+2584|The ánima answers
+2585|Your steps bring back the color
+2587|It looks asleep in the sun on the Green Path. The thorns come out once you're close.
+2588|Its roots break the ground and strangle whatever steps on its hillside.
+2589|Born from the embers the fog could not put out. It still burns with rage.
+2590|Its mane melts metal. It only calms down for those who don't back away.
+2591|A wave with a bad temper. It collects anchors from the ships it capsizes.
+2592|Around its neck it wears the anchor of the first ship it ever sank. It's very proud of it.
+2593|It dives on its prey, riding the wind. You don't hear it: you only feel the cut.
+2594|When it opens its wings, it starts to snow. Even in summer.
+2595|It sleeps for centuries underground and wakes up hungry for minerals. There's iron in your blood too.
+2596|A mountain with a bad temper. The crystals on its back have broken a hundred swords.
+2597|Its lantern guides travelers… toward the ravine. It thinks this is hilarious.
+2598|Queen of the lights. She turned her lantern into a scepter and never forgives a sloppy bow.
+2599|Fog that took shape. It steals a memory from you with every touch.
+2600|It walks at night with its club. If you sleep in its clearing, it wakes you with blows.
+2601|A thief of memories. It takes your name and leaves you moon dust in return.
+2602|It lurks motionless on the cliffs. If you see the rock blink, it's already too late.
+2603|It swims under the sand without a sound. It goes for the ankles.
+2604|It sets barns on fire to warm its hands.
+2605|Where it breathes, water turns to blades.
+2606|Mud that swallows your boots, and then the rest.
+2607|It sees in total darkness. It hates lanterns and whoever carries them.
+2608|Living crystal with quartz teeth. The miners learned not to follow it.
+2609|It rises with the tide and drags off those who sleep on the shore.
+2610|It dissolves wood in minutes and metal in hours.
+2611|Molten rock that rolls downhill and doesn't know how to stop.
+2612|A toad that carries the swamp on its back. It gets angry if you step on its lily pad.
+2613|It hunts in flocks. Its scream puts out torches.
+2614|Inside it keeps a fish, a hat and a boot. Nobody dares to claim them.
+2615|Its spores put to sleep whoever wakes it. Many are still asleep.
+2616|It watches the tunnels and never forgets a face. It holds grudges for years.
+2617|It waits in the puddles of the mine. First it squeezes, then it checks what it caught.
+2618|It laughs in the darkness of the mines. The laugh always comes from behind you.
+2619|A guard machine nobody switched off. To it, everyone is an intruder.
+2620|It blends in with the foliage. Its leaves cut like razors.
+2621|It throws fire with both hands and laughs before it hits.
+2622|Its tail is a torch. It has burned down three towns without noticing.
+2623|With each fight it grows new crystals, and all of them are sharp.
+2624|They locked it in an amethyst box for a good reason.
+2625|It never blinks. Whoever holds its gaze forgets how to leave.
+2626|A young dragon that has already eaten its first knight.
+2627|A young Devourer. It swallows light and grows. It swallows more and grows more.
+2628|It spent years locked in a lamp. It came out wanting revenge.
+2629|Level
+2630|Element
+2631|Name
+2632|Carried by
+2633|Newest
+2634|The second slot opens on awakening.
+2635|The third opens at affinity 100.
+2636|no
+2637|Sort by
+2638|Reverse order
+2639|All
+2640|Free
+2641|In use
+2642|Duplicates
+2643|★ Protected
+2644|None match this filter.
+2645|{}'s spirit
+2646|Free
+2647|Tap the spirit for
+2648|Tap a character to change their spirit, or a spirit to see what it does.
+2649|Carrying now
+2650|Choosing for {}
+2651|Done
+2652|Now carries {}
+2653|Now carries none
+2654|Affinity {}/100.
+2655|Merge
+2656|Close details
+2657|When merged it can pass on:
+2658|At 30 it teaches {}.
+2659|At 75 it grants {}.
+2660|At its highest rank.
+2661|Evolves at Lv {}.
+2662|Already awakened.
+2663|Awakens at Lv 12 with affinity 30.
+2664|Take from
+2665|Give to
+2666|Carried by
+2667|Give
+2668|★ Protected
+2669|☆ Protect
+2670|{} is now at
+2671|· Affinity
+2672|Another merge
+2673|View spirit
+2674|{} spirits live
+2675|One spirit lives
+2676|evolved!
+2677|It has awakened! It gives more strength to whoever carries it and can inherit more skills.
+2678|You need at least two spirits to merge.
+2679|Choose the spirit you want to
+2680|make stronger
+2681|It stays and gets stronger
+2682|Tap the ones that
+2683|will give it their strength
+2684|. Those of the same element give more affinity.
+2685|Select duplicates ({})
+2686|Clear selection
+2687|Can't be merged
+2688|Protected
+2689|Lv {} → {} · Affinity {} → {}
+2690|Evolves into {}!
+2691|Awakens!
+2692|Gains experience
+2693|Inherits up to {} ({}/{}):
+2694|Inherits one:
+2695|Merge {} into {}
+2696|The chosen ones disappear
+2697|The chosen one disappears
+2698|You haven't chosen any yet. You'll see the result here before merging.
+2699|bonded out of {}
+2700|My spirits{}
+2701|{} can't be merged
+2702|Carried by {}. Take it off first
+2703|It's protected. Remove its ★ first
+2704|Regenerates
+2705|Critical
+2706|Dodge
+2707|Shieldbreaker Slash
+2708|Sword on one enemy, removes 2 shields
+2709|Burning Heart
+2710|Your ATK and MAG rise a lot for 3 rounds
+2711|Whirl of Embers
+2712|Sword and fire on all
+2713|Hearthfire
+2714|Team ATK and MAG ↑ 3 rounds
+2715|Last Bonfire
+2716|Fire ×3 on one enemy
+2717|Sure Arrow
+2718|Bow on one enemy, easy critical
+2719|Song of the Tide
+2720|The team recovers HP for 3 rounds
+2721|Icy Rain
+2722|Water ×4 at random
+2723|Hawk Eye
+2724|Your ATK rises a lot and you land more criticals
+2725|Embrace of the Lake
+2726|Heals the team and raises its DEF
+2727|Sentinel Stance
+2728|Your DEF rises a lot and you recover HP
+2729|Piercing Thrust
+2730|Spear on one enemy, removes 2 shields
+2731|Tailwind
+2732|Team SPD and dodge ↑ 3 rounds
+2733|Cutting Gale
+2734|Wind and spear on all
+2735|Eagle's Fall
+2736|Spear and wind: huge blow
+2737|Double Swipe
+2738|Chain ×2 on one enemy
+2739|Thousand Leaves
+2740|Your SPD rises a lot and you dodge more
+2741|Thirsty Roots
+2742|Plant on one enemy, steals its HP
+2743|Fireside Tale
+2744|Team ATK ↑ and recovers EP
+2745|Chain of Brambles
+2746|Chain and plant on all
+2747|Rising Spark
+2748|Your MAG rises a lot and you land more criticals
+2749|Orb of Light
+2750|Magnetic Field
+2751|Team MAG and DEF ↑ 3 rounds
+2752|Shieldbreaker Thunder
+2753|Lightning on one enemy, removes 2 shields
+2754|Endless Lightning
+2755|Lightning ×5 at random
+2756|Ember Blessing
+2757|Team ATK ↑ 3 rounds
+2758|Dew Blessing
+2759|Forest Blessing
+2760|Team DEF ↑ 3 rounds
+2761|Breeze Blessing
+2762|Team SPD ↑ 3 rounds
+2763|Rock Skin
+2764|Your DEF rises a lot for 4 rounds
+2765|Dawn Blessing
+2766|Team MAG ↑ 3 rounds
+2767|Cloak of Shadow
+2768|You dodge more and land more criticals
+2769|Thunder Blessing
+2770|Team criticals ↑ 3 rounds
+2771|· {} EP
+2772|Learned at level {}
+2773|When their ánima evolves (level {})
+2774|· {} to learn
+2775|Thanks to {}
+2776|To learn
+2777|Strength
+2778|Magic
+2779|Resistance
+2780|Speed
+2781|Vitality
+2782|Energy
+2783|{} reaches attunement {} with
+2784|Crushing Blow
+2785|Very strong hit with your weapon, removes 2 shields
+2786|Flurry of Blows
+2787|Your weapon ×4 at random
+2788|Arcane Burst
+2789|Your element, very strong, on one enemy
+2790|Provoke
+2791|Enemies target you for 3 rounds and your DEF rises
+2792|Purify
+2793|Heals the team a little and removes ailments
+2794|Second Wind
+2795|You recover 40% of your HP
+2796|Meditate
+2797|You recover 8 EP each round, 3 rounds
+2798|Relentless Arm
+2799|Your ATK hits deal 15% more damage
+2800|Clear Mind
+2801|Your skills cost 20% less EP
+2802|Counterattack
+2803|35% chance to hit back when only you are attacked
+2804|Firm Will
+2805|Enemy magic deals 20% less damage to you
+2806|Double Step
+2807|15% chance to act again on your turn
+2808|Last One Standing
+2809|Once per battle you survive with 1 HP
+2810|Deep Bond
+2811|You start each battle with +30 bond
+2812|Dance of Steel
+2813|+20% criticals with ATK
+2814|Runic Edge
+2815|Your normal attack adds your element
+2816|Channeler
+2817|You recover 3 EP each round
+2818|Bulwark
+2819|While you're standing, the team takes 10% less damage
+2820|Healing Heart
+2821|Your healing restores 30% more
+2822|Vital Rhythm
+2823|Volcanic Edge
+2824|Meteor
+2825|Tide Cut
+2826|Root Claw
+2827|Living Jungle
+2828|Gale Thrust
+2829|Mountain Fist
+2830|Blade of Dawn
+2831|Judgment of Light
+2832|Night Edge
+2833|Eclipse
+2834|Lightning Strike
+2835|Broken Sky
+2836|{} and your weapon on one enemy
+2837|{} on all, very strong
+2838|Mastery: {}
+2839|+20% damage with {} and you take 20% less from that element
+2840|Provokes
+2841|Attunement {}
+2842|Holds on!
+2843|Counterattack!
+2844|Double step!
+2845|Path of the Edge
+2846|Arcane Path
+2847|Path of the Wall
+2848|Path of Calm
+2849|Path of the Dance
+2850|Path of the Oak
+2851|Path of the Spring
+2852|No path chosen
+2853|Active · {} EP
+2854|Passive
+2855|Equip
+2856|You gain {} points per level. You can change them for free whenever you want.
+2857|1 at a time
+2858|5 at a time
+2859|Reset
+2860|Equipped skills · {}/{}
+2861|They add to the ones {} already knows. You unlock them with attributes and with spirit attunement.
+2862|{}'s attunement
+2863|{}'s build, {} points
+2864|{} of {} points
+2865|Remove from {}
+2866|Add to {}
+2867|· with {}: {}
+2868|Not sure what to choose? Spend what's left by style:
+2869|Remove {}
+2870|Show less
+2871|Show all {} skills
+2872|New skill: {}
+2873|No room: remove one first

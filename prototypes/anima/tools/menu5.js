@@ -1,0 +1,4 @@
+const {open}=require('./lib.js');(async()=>{const {b,p,errs}=await open('http://localhost:8123/prueba.html',{vp:{width:390,height:844}});const E=s=>p.evaluate(s=>__X.ev(s),s);
+await E(`(()=>{newGame();S.party=newParty().slice(0,1);S.spirits=[{uid:1,sp:'ondino',lv:13,xp:0,af:100,desp:1,her:'destello',her2:'tornado',her3:'polvo'}];S.uid=2;S.party[0].sup=1;TD().forEach(recalc);titleEl.classList.add('hide');S.mode='map';battle([{sp:'hongo',lv:3}],{wild:true});0})()`).catch(e=>console.log(e.message.slice(0,200)));
+for(let i=0;i<40;i++){await p.waitForTimeout(500);const t=await p.locator('#cmd button').allInnerTexts();const k=t.findIndex(x=>/Habil/i.test(x));if(k>=0){await p.locator('#cmd button').nth(k).click();await p.waitForTimeout(600);const L=await p.locator('#cmd button').allInnerTexts();console.log(L.map(x=>x.split('\n')[0]).join(' | '));if(L.some(x=>/Tornado/.test(x))){await p.screenshot({path:'ev/m5.png'});break}}}
+console.log(errs);await b.close()})()

@@ -1,0 +1,1 @@
+const {open,skip}=require('./lib.js');(async()=>{const {b,p,errs}=await open(process.argv[2],{vp:{width:412,height:860}});await p.click('#bStart');console.log('mapa',await skip(p,()=>__anima.S.mode=='map'&&!__anima.S.busy,40000));await p.waitForTimeout(1500);await p.screenshot({path:'cap/final.png'});console.log(errs.filter(e=>!/Driver/.test(e)));await b.close()})()

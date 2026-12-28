@@ -1,0 +1,10 @@
+const {open}=require('./lib.js');(async()=>{const W=+process.argv[2];const {b,p,errs}=await open('http://localhost:8123/prueba.html',{vp:{width:W,height:W<360?640:844}});const E=s=>p.evaluate(s=>__X.ev(s),s),listo=async()=>{for(let i=0;i<200;i++){if(await p.evaluate(()=>window.__anima&&__anima.S.mode=='title').catch(()=>0))return;await p.waitForTimeout(100)}};
+const t=(n,v,x)=>console.log(v?'OK':'FALLA',W,n,x??'');
+await p.waitForTimeout(1500);await E(`newGame();S.mode='map';titleEl.classList.add('hide');0`);await p.waitForTimeout(3300);let a=await E('S.flags.tj');t('cuenta',a>1&&a<9,a);
+await E('ULTI=performance.now()-130000;0');await p.waitForTimeout(1200);await p.waitForTimeout(2500);a=await E('S.flags.tj');await p.waitForTimeout(2200);t('se detiene si no hay nadie',await E('S.flags.tj')===a);
+await p.mouse.move(50,50);await p.waitForTimeout(3000);t('sigue al volver',await E('S.flags.tj')>a);
+await E(`S.flags.tj=5025;save();MT='ajustes';renderModal();modal.classList.remove('hide');0`);t('menú',/1 h 23 min/.test(await p.textContent('.tj')),await p.textContent('.tj'));await p.screenshot({path:`cap/tj${W}a.png`});
+await p.reload();await listo();await p.click('#bCont');for(let i=0;i<80&&await E("S.mode!=='map'||S.busy");i++)await p.waitForTimeout(100);await p.waitForTimeout(4000);a=await E('S.flags.tj');t('se guarda',a>=5025&&a<5040,a);
+await E(`S.flags.fin=1;S.flags.tj1=9000;S.flags.fin2=1;modal.classList.add('hide');S.flags.tj=18300;titleEl.classList.remove('hide');finDos();0`);await p.waitForTimeout(2500);t('final',/5 h 5 min.*2 h 30 min/.test(await p.textContent('#title .tj')),await p.textContent('#title .tj'));await p.screenshot({path:`cap/tj${W}b.png`});
+await E(`S.mode='map';S.flags={lia:1};0`);for(let i=0;i<40&&await E('S.flags.tj==null');i++)await p.waitForTimeout(150);t('partida vieja avisa',await E('S.flags.tjp===1'));await E(`newGame();0`);for(let i=0;i<40&&await E('S.flags.tj==null');i++)await p.waitForTimeout(150);t('nueva empieza en cero',await E('S.flags.tj<4&&!S.flags.tjp'),await E('JSON.stringify(S.flags)'));
+console.log(errs.filter(e=>!/Driver/.test(e)));await b.close()})()

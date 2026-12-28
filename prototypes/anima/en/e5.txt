@@ -1,0 +1,510 @@
+1950|Auron, Town of the Bulbon
+1951|Auron Gate
+1952|The door has three bolts. Someone whispers through the slot: “We're not buying light. We have nothing to pay with”.
+1953|A sign: “Lamps repaired. Don't ask what's inside them”.
+1954|The tavern is full and silent. Everyone is staring at their glass.
+1955|A house without a lamp. The only one on the street.
+1956|Silk curtains. Inside, someone is playing the piano for nobody.
+1957|A tiny dog barks very politely.
+1958|There's a ball inside. The music sounds the same as twenty years ago.
+1959|A plaque: “House of Memory. Closed for lack of visitors”.
+1960|The water tastes of metal, but it heals. Your party regains its strength.
+1961|LUMINARA. “The city that never sleeps.” Someone wrote below: “because they won't let it”.
+1962|The lamp holds a candle. It trembles in the wind, but its light is its own.
+1963|There's a blue light inside the glass. It presses against it when you come near.
+1964|Fwoo… It's an *ánima*. She says she's cold.
+1965|The stall sells candles. Nobody dares to buy them: they're forbidden.
+1966|An official notice: “Wanted: blonde girl, 16 years old. Answers to the name of Ilana”. The ink of the name is fading by itself.
+1967|The *Crystal Way*: a channel that runs under the whole city. It carries the strength they take from the ánimas.
+1968|“To the Council, for eighty years of peace.” There are marks of burned-out candles on the pedestal.
+1969|An empty cage. There are marks on the floor: little lines in groups of five. Someone was counting the days.
+1970|Cell
+1971|New Seal
+1972|Sora
+1973|Quin
+1974|Mirlo
+1975|Perla
+1976|Vera
+1977|Dario
+1978|People's Hall
+1979|Hall of the Seal
+1980|Palace Gardens
+1981|Avenue of Lamps
+1982|Lower District
+1983|Chapter {} · {}
+1984|Seven quiet days go by. One morning, someone comes running.
+1985|Ayla! An urgent letter from *Aurora*! I didn't even stop to sleep.
+1986|The letter says: “Dear Ayla: Ilana went alone to *Luminara* to rescue Cassian, her guardian. She used to write to me every day”.
+1987|“Three days ago, her letters started arriving *blank*. Don't tell her I asked you for help. — Madame Elara”.
+1988|Who sends a blank letter?
+1989|Someone who no longer remembers what they wanted to say.
+1990|When we said goodbye, Ilana had a *gray stain* on her hand. She asked me not to say anything. And I didn't.
+1991|Then let's say it now. When do we leave?
+1992|After you eat. Here, I packed food for the road.
+1993|I know what it's like to have someone cross the fog for you. Go get that girl, Ayla. And *bring her here to eat*.
+1994|Fwoo! There's a new portal near the house. It goes straight to Aurora!
+1995|Blank Letters
+1996|You receive {}
+1997|You came. I'm not going to cry, so stop looking at me like that.
+1998|Look at her letters. The first one is three pages long. The last one is just a dot.
+1999|What's happening to her?
+2000|Ilana knows how to calm the *fog*. She touches it, and people remember again. You saw her do it here.
+2001|But the forgetting doesn't disappear. *It stays inside her*. Each memory she gives back costs her one of her own.
+2002|That's why she was hiding her hand…
+2003|I was her manners teacher. I taught her to hold a cup when she was thirteen.
+2004|I used to tell her: “*Elegance is the first armor*. If you can't hold yourself up, the world will bend you”.
+2005|They weren't manners. They were exercises to help her control her light without the nobles noticing. I should have told her.
+2006|If she forgets who she is, say those words to her. Maybe she'll recognize them.
+2007|The road to Luminara goes through *Auron*, Kael's town. He went ahead. I opened a portal by the square.
+2008|I'm coming too.
+2009|Aurelius? You're Ilana's ánima! Why aren't you with her?
+2010|Because last night she asked me who I was. And a king doesn't stay where he isn't known.
+2011|His voice breaks on the last word.
+2012|Ilana served me tea yesterday. She spilled half of it. It was the best tea of my life.
+2013|They tell me you can see the stars in Luminara. It was about time.
+2014|The portal to *Auron* is near the square, to the north. Look for Kael.
+2015|And remember the words: “Elegance is the first armor”.
+2016|Auron, the Town of Stone
+2017|The fog here is purple and smells of metal. Among the rocks there are small, perfect, handmade houses.
+2018|You made it! Welcome to my home. Well… to the place where they threw us, which is now my home.
+2019|We *Bulbon* are born without ánimas. That's why the nobles used us in their mines. When the metal ran out, they left us here.
+2020|Did Ilana come through town?
+2021|Five days ago. The well was full of fog and the children couldn't drink. She put her hand in… and the water came out clean.
+2022|Then she asked me my name. *Twice*.
+2023|The road to Luminara is closed. Talk to *Grandpa Copper*, in the square. Be patient: he doesn't trust anyone from outside.
+2024|I finished my house. It has two chairs. The second one is for when you visit.
+2025|Luminara without its lamps? I have to see that. We dug that glass out of the mine.
+2026|I always thought we existed for nothing. Only so that others wouldn't have to work.
+2027|Last night we held up a mountain with our hands. *Us*. Go to the cave, to the north. I'll look after the town.
+2028|There are *{}* anchor stones left. Bram, Silas and Tila are beside them.
+2029|*Grandpa Copper* is in the square, up the road.
+2030|More visitors. What have you come to take this time? There's no gold left.
+2031|We're looking for a friend. Her name is Ilana.
+2032|The noble. When a noble looks at us, it's to count how many arms we have.
+2033|She cleaned your well.
+2034|…Yes. And she asked for nothing. That's what won't let me sleep.
+2035|Listen. Every night an *Essence Devourer* comes down: a beast that eats light. It lives between us and the way out.
+2036|We have a trap, a *stone cage*. But it needs three lit *anchor stones*, and we have no ánimas to light them.
+2037|Fwoo! We do!
+2038|*{} of 3* anchor stones are glowing. Still missing: {}.
+2039|Bram's, to the west
+2040|Silas's, to the east
+2041|Tila's, next to the school
+2042|A messenger came from Luminara to buy stone. To *buy* it. I made him say the word three times.
+2043|They say they're going to write our names on the palaces in Luminara. They can start with my father's.
+2044|The gate is open. *Balear* sleeps in the cave. My grandfather used to say he's the end of the world.
+2045|Your friend went in there alone. And she walked out again. So maybe my grandfather was exaggerating.
+2046|A round stone, carved with great care. It's cold.
+2047|The anchor stone glows. It beats slowly, like a heart.
+2048|Anchor stones lit: *{} of 3*.{}
+2049|Go back to Grandpa Copper.
+2050|Strangers? Talk to Grandpa first. Nobody hammers here without his permission.
+2051|I'm *Bram*. The nobles said a Bulbon can't have fire. One day I got so angry I melted my pickaxe.
+2052|Your friend held my hand, and since then it won't go out. The bad thing is that light attracts *voracious larvae*. Here they come!
+2053|Voracious larvae
+2054|Ha! You fight like miners: ugly and to the end.
+2055|I'll bring the heat. Brasa, you bring the spark.
+2056|FWOO!
+2057|Bram and Brasa touch the stone at the same time. It lights up orange.
+2058|You broke the lamps? Bring me the glass. I'm going to make bells.
+2059|Want better weapons? The iron here is stubborn, like us.
+2060|One moment, I'm listening to this book. …No, not reading. *Listening*.
+2061|I'm *Silas*, a reader of echoes. Objects remember what they've heard. I just lend an ear.
+2062|This stone keeps the voice of the first Bulbon who came to Auron. To light it, you have to finish his sentence.
+2063|The stone whispers: “They took our name. They took our house. But they couldn't take…”
+2064|How does the stone's sentence end?
+2065|“…the gold we hid.”
+2066|“…our thirst for revenge.”
+2067|“…the hands we'll rebuild it with.”
+2068|No. The voice doesn't sound angry. It sounds *tired, but calm*. Think about what the Bulbon do.
+2069|No. There was never any gold for them here. Look at the houses: what did they build them with?
+2070|Listen again.
+2071|“…the hands we'll rebuild it with.” The stone lights up blue.
+2072|Your friend got it right the first time. Then she asked me what we were talking about.
+2073|I could hear the palace from here. The walls are telling everything they've seen. I'm going to need more ink.
+2074|Balear doesn't destroy because he wants to. In the old books, that's always what they *call* him for. Nobody invites him to anything else.
+2075|Hi! My grandpa is the one in the square. He looks angry, but that's just his face.
+2076|I look after this stone. I tell it a story every day so it won't feel lonely.
+2077|But yesterday I forgot the ending. Will you help me? There was a girl who crossed the fog to find her mom…
+2078|…I think I know that one.
+2079|How does the story end?
+2080|“…and her mom recognized her.”
+2081|“…and she made it in time for dinner.”
+2082|“…and to this day she sets out one extra plate.”
+2083|And her mom said: “Ayla. I gave it to you myself”.
+2084|She was late. She got scolded. It was the most beautiful thing in the world.
+2085|In case someone comes who has nowhere to eat dinner.
+2086|Now that's an ending!
+2087|The stone lights up gold, as if it had liked it too.
+2088|I told the stone Ilana's story. Now it asks for that one every night.
+2089|When I grow up I'm going to build a house with a roof of stars.
+2090|Now that the roads are open, we've got cloth, salt and sugar. Sugar!
+2091|We trade everything here. What we don't have, we make.
+2092|The three stones are glowing. Then it's tonight.
+2093|The ground shakes. A shadow the size of a house comes down from the quarry.
+2094|Bulbon! To the cage! Nobody stands around idle!
+2095|We'll hold it. You hit it!
+2096|It's shadow and fire. Let's use *water*, *light* and *earth*.
+2097|The beast falls apart. Hundreds of tiny lights come out of it and rise like seeds.
+2098|Grandpa, can you let go of the stone now?
+2099|I don't want to. It's the first time I've carried something that's *ours*.
+2100|Girl with the fire: nobody had ever asked us for help. They only gave us orders. Thank you for the difference.
+2101|The gate is open. In the cave, to the north, is the road to Luminara… and *Balear*.
+2102|Who is Balear?
+2103|The spirit of catastrophes. They say that every time he woke up, a city came to an end.
+2104|A red eye opens in the darkness. Then another. Then many.
+2105|Who do you want me to destroy this time?
+2106|What? Nobody!
+2107|Liars. They only ever call me for that. Kings, mages, armies. They wake me up, I break what they ask, and they leave.
+2108|A few days ago a girl with a gray hand came in. I thought she had come for the same thing.
+2109|She sat down. She said “*good night*” to me. And she left.
+2110|I haven't slept for five days. What did she WANT? What do YOU want?
+2111|He's scared. And he's wind and earth: let's use *fire*, *plant* and *water*.
+2112|Balear goes still. The storm around him turns to drizzle.
+2113|You didn't leave. Not even now.
+2114|Then… why did you wake me up?
+2115|What does Ayla answer?
+2116|“To ask you your name and what you like.”
+2117|“To say good night to you.”
+2118|“To invite you to dinner.”
+2119|Balear. And I like… rain. Nobody had ever asked me.
+2120|Good… night. Is that how you say it? It sounds nice.
+2121|Dinner? Me? I'm going to need a very big chair.
+2122|He's not a catastrophe. He's someone who has been *alone* for a thousand years. …That feels familiar.
+2123|The tunnel comes out in Luminara. I can't go in without breaking the city. But there's something I do better than anyone.
+2124|*Noise*. When you need everyone to look the other way, call me.
+2125|Behind Balear, a blue *portal* opens.
+2126|Balear is your friend
+2127|Luminara, the City That Never Sleeps
+2128|You come out onto a street of white stone. It's night, but there's so much blue light that you can't see a single star.
+2129|What's inside the lamps?
+2130|…Fwoo. Ayla. *They're looking at us*.
+2131|They're ánimas. Every lamp is a person who was left without theirs.
+2132|I grew up here. I thought the light was just… light.
+2133|Shhh. Keep your voices down. My name is *Sora*. Kael told me you'd come. Let's talk here, where the guards don't go.
+2134|I watch this city from the rooftops. The wind tells me what goes on inside.
+2135|Ilana came in four days ago. Nobody captured her. She walked up to the palace gate and said: “I'm looking for someone. *I don't remember who*”.
+2136|We're too late…
+2137|Not yet. The *Great Elder*, the leader of the nobles, sat her on the *new Seal*. She absorbs the fog, and the Seal turns it into light for the city.
+2138|They're using her as a lamp?
+2139|Yes. And the more light she gives, the less she remembers.
+2140|*Cassian* is alive, in the palace cells. He has known her since she was a child. If anyone can make her remember, it's him.
+2141|Go up the avenue. *Valerius*, Ilana's cousin, guards the way to the gardens. He's charming. Don't believe a word he says.
+2142|The wind smells different. It no longer carries crying.
+2143|You have the key. Go into the palace, north of the gardens. I'll keep watch from above.
+2144|The woman in the garden is *Lady Valerius*, Ilana's mother. She threw her out of the house. Be careful.
+2145|Valerius is at the end of the avenue, to the north.
+2146|Visitors! How delightful. I'm *Valerius*, Ilana's cousin. She's resting. She isn't seeing anyone.
+2147|She's sitting on a seal that's erasing her memory.
+2148|She *volunteered*. Well: I signed for her. I signed her banishment too. I have beautiful handwriting.
+2149|You sold your own cousin?
+2150|The city needs light. Someone has to be the lamp. I'd rather it wasn't me.
+2151|He's light and wind. Let's use *shadow*, *fire* and *earth*!
+2152|All right, all right! Go through! My suit was new.
+2153|She never talked to me, you know. When we were children I told her everything, and she just looked out the window.
+2154|…It never occurred to me to ask.
+2155|Valerius leaves, without his smile. The way to the *palace gardens* is clear.
+2156|I healed fourteen people today. Before, I would have been ashamed to say that out loud.
+2157|I'm going to apologize to her every day. Not because she needs it. Because it's true every day.
+2158|The palace door is to the north. Use the key. And please… don't tell her I gave it to you.
+2159|You're going to tell her yourself.
+2160|This garden is private. Leave.
+2161|Are you Ilana's mom?
+2162|I am *Lady Valerius*. Ilana stopped being my daughter the night she touched the seal.
+2163|She had taken off her brooch in front of everyone and sent her to the moor without a hug.
+2164|She threw her out. Her own daughter.
+2165|The elegance of not answering, young lady.
+2166|Lady Valerius is clenching her hands. They're shaking. What does Ayla say to her?
+2167|“My mom forgot me. And she still kept a plate for me.”
+2168|“You're scared.”
+2169|“What would have happened if Ilana had stayed?”
+2170|…A plate?
+2171|Don't say that. The walls have ears here.
+2172|…Nobody had ever asked me.
+2173|She sits down on the bench. Suddenly she looks very tired.
+2174|If Ilana had stayed, they would have sat her on the Seal that same night. *I knew it the moment I saw her light*.
+2175|I had one minute to save her. If I hugged her, everyone would know I cared, and they would use her to control me.
+2176|So I was cruel. As cruel as I knew how to be. *I preferred her alive and hating me.*
+2177|And she thought you didn't love her.
+2178|I have an ánima too. It *heals* people. They taught me to hide it: they said healing is for the weak. I've kept it silent since I was sixteen.
+2179|Take this. It's the palace key. The cells are to the right of the hall. Get Cassian out first.
+2180|Come with us.
+2181|I wouldn't know what to say to her.
+2182|Start with “hello”.
+2183|You receive the palace key
+2184|The palace door is locked. A phrase is engraved on it: “Silence is the greatest virtue”.
+2185|Fwoo! What a sad thing to write on a door.
+2186|The hall is huge and freezing. At the far end, on a glowing seal, a girl is sitting. She doesn't move.
+2187|Ilana!
+2188|Wait! If you wake her alone, she won't recognize you. *Cassian* first: the cells are on the right.
+2189|On the other side of the bars a man is sitting on the floor. He doesn't raise his head.
+2190|You're early today. Did you forget that you already fed me, or that you didn't?
+2191|We're not guards. Are you Cassian?
+2192|…Nobody has said that name in a long time. First they stopped beating me. Then they stopped talking to me. In the end they forgot there was anyone here.
+2193|Is *she* safe?
+2194|That's the first thing he asks. Not “get me out”. *She*.
+2195|The lock is old, but it's noisy. The whole guard will come.
+2196|Then we need more noise. *Balear!*
+2197|Thunder shakes the city. All the guards run to the windows. Nobody hears the bars fall.
+2198|*Noise*…
+2199|When Ilana was nine, she asked me: “If something goes wrong, what would you do?”.
+2200|I told her: “*I would become the noise that lets you escape*”. And I gave her a coin, to remind her that power is either spent or shared.
+2201|On the night of the gala I made all the noise I could. She escaped. I didn't. It was a good deal.
+2202|Ilana is in the hall. The fog has taken almost everything from her. She doesn't even remember her name.
+2203|Cassian stands up. His left arm hangs loose: they broke it and let it heal badly.
+2204|You can't fight like that.
+2205|I'm not going to fight. I'm going to *say hello to her*.
+2206|Elbarain
+2207|But I can fight.
+2208|A golden light in the shape of a knight takes its place behind the party. It's *Elbarain*, Cassian's ánima.
+2209|Cassian is free. Elbarain protects you
+2210|Madame Elara taught her how to hold a cup. What did she always tell her?
+2211|“Elegance is the first armor.”
+2212|“A lady never asks for help.”
+2213|“Silence is the greatest virtue.”
+2214|The nobles used those words to keep her quiet. Think about what *Elara* told us, with the letters in her hand.
+2215|…Back straight… A cup… It smelled of herbs…
+2216|When Ilana was nine, she asked Cassian a question. What did he answer?
+2217|“I would become the noise that lets you escape.”
+2218|“I would keep still until the danger passed.”
+2219|“I would find an army to defend you.”
+2220|No. I never promised her an army, or to keep still. Think of Balear's *thunder*.
+2221|…Noise… Someone made a lot of noise… so I could run…
+2222|Ilana gave a name to a city that had none. Which name?
+2223|Almost. It was the city where we met her, the one with the three stones with names. It's called after the first light of the day.
+2224|…I… I gave something a name. And the sun came out.
+2225|The seal has gone dark. Someone put a flower vase on it.
+2226|The girl on the seal doesn't blink. Her hair is turning gray.
+2227|Not yet. Let's get *Cassian* out first: the cells are on the right.
+2228|Stop. I am the voice of the Council. I have looked after this light for eighty years.
+2229|Eighty years of locking people up in glass.
+2230|That girl carries the fog of the whole world. *She doesn't suffer*: she no longer remembers how. Isn't that mercy?
+2231|My mom didn't suffer either. She just set out a plate for someone she couldn't remember. *That's not mercy.*
+2232|I drew the first seal. This one even copied my mistake: a crooked line, down there. *That's where it breaks*.
+2233|Then you will learn what darkness is.
+2234|He's light and earth. Use *plant*, *water* and *shadow*!
+2235|Eighty years… I had a sister. She went into the first lamp. *I don't remember her name*.
+2236|The seal cracks. All the fog Ilana was holding pours out at once and takes her shape.
+2237|Don't come near me. I don't know who you are. But I don't want to hurt you.
+2238|Ilana…
+2239|Who are you? Why are you crying?
+2240|It's the fog that won't let go of her. It's shadow and water: *light*, *wind* and *plant*!
+2241|The fog stops attacking. It surrounds Ilana and waits.
+2242|Help me. They say memories come back if someone kept them. Tell her *what you know about her*.
+2243|…No… Nobody who loved me ever said that.
+2244|I brought you something. It's yours.
+2245|He puts the coin in her hand. Where he touches it, her hand is no longer gray.
+2246|This coin… Someone told me power is either spent or shared.
+2247|My lady…
+2248|I'm not your lady, Cassian. I'm someone who missed her guardian.
+2249|Cassian laughs and cries at the same time. With his good arm, he hugs her.
+2250|I kept everyone's forgetting. I thought that if I carried it, nobody else would have to.
+2251|Ayla takes her hand. Lia takes Ayla's. Bastian, Lia's. The gray stain is shared out, fades and is gone.
+2252|Everyone turns around. Lady Valerius is at the door, without her jewels.
+2253|…Mother.
+2254|That night I told you your light was your end. I lied. *Your light was the only thing I wanted to save*. And I didn't know how to tell you.
+2255|I'm not asking you to forgive me today.
+2256|She puts her hands on Cassian's arm. A shy green light comes out, after thirty years of silence. The bone slips back into place.
+2257|…Now I can make noise with both arms.
+2258|I don't know if I can forgive you. But *stay close*. I want to find out.
+2259|Ilana. Before we go on… I said a queen doesn't apologize.
+2260|I remember.
+2261|I left when you didn't recognize me. It was cowardly. *I'm sorry.*
+2262|Sit up straight, Aurelius. We have work to do.
+2263|The seal powers the *Crystal Way*: the strength of all the ánimas is locked in there. We have to open it. Who will help me?
+2264|I thought you'd never ask.
+2265|They put their hands on the seal, all together. One by one, the lamps of Luminara go out.
+2266|And out of each one comes a light that knows where it's going.
+2267|FWOO! Look! They're going home!
+2268|The city is left in the dark. A boy points up. It's the first time he has seen the *stars*.
+2269|Luminara Put Out Its Lamps
+2270|My mom gave me a job before I left.
+2271|What job?
+2272|To bring you home to eat.
+2273|Breeze Village. One table isn't enough, so they pushed three together. The neighbors brought the chairs.
+2274|You're late! Wash your hands. Are you Ilana? You're skin and bones. Sit down.
+2275|Ma'am, I… broke the seal. Because of me, you forgot your daughter.
+2276|And because of you, hundreds of people got their ánimas back. Have some bread.
+2277|Excuse me. How do you apologize to a daughter?
+2278|With soup. And the next day, again. Come, I'll teach you how to make it.
+2279|{} hands out the spoons and counts them twice. There are enough for everyone.
+2280|You owed me the end of a story. This one will do.
+2281|Outside there's a very soft roll of thunder. It's Balear, who has learned to knock.
+2282|Come in, come in! Do you eat a lot?
+2283|Is it always this noisy?
+2284|Mom. How many plates did you put out?
+2285|I didn't count them, dear. *I put out all of them*.
+2286|All the Plates on the Table
+2287|Luminara put out its lamps and the ánimas went home. Ilana remembered her name, Cassian got his back, and a mother learned to say “hello”. You finished at level {}, with {} of {} spirits and {} of {} quests completed.
+2288|You receive Cassian's Coin. Ilana, Cassian and Lady Valerius are waiting for you in Aurora.
+2289|I still forget things sometimes. Now I write them down. And if I don't, I ask.
+2290|Do you know what the hardest part was? Not calming the fog. *Asking for help*.
+2291|They offered to make me captain of the guard. I said no. I'd rather bring Ilana her tea and count the exits.
+2292|Out of habit? No. Because I like the conversation.
+2293|Find Madame Elara in Aurora
+2294|Ilana went alone to Luminara and her letters arrive blank. Elara knows why.
+2295|Cross the portal to Auron, by the square
+2296|The road to Luminara goes through Kael's town.
+2297|Talk to Grandpa Copper in the square
+2298|He knows how to open the road to Luminara.
+2299|Light the anchor stones ({} of 3)
+2300|The three stones hold up the cage that will trap the Devourer.
+2301|Go back to Grandpa Copper
+2302|The stones are glowing. It's time to face the Essence Devourer.
+2303|Enter the northern cave and talk to Balear
+2304|The road to Luminara is behind him. Ilana already went that way.
+2305|Cross the portal in the cave
+2306|It leads to Luminara, where Ilana and Cassian are.
+2307|Talk to Sora
+2308|She has been watching the city for days and knows where Ilana is.
+2309|Go up the avenue to the gardens
+2310|Valerius, Ilana's cousin, blocks the way to the palace.
+2311|Talk to Lady Valerius in the gardens
+2312|She is Ilana's mother and has the palace key.
+2313|Enter the palace and free Cassian
+2314|He has known Ilana since she was a child. Only he can help her remember.
+2315|Approach the seal, where Ilana is
+2316|The fog took her memories. You have to give them back to her.
+2317|Go home with Ilana
+2318|Mom asked you to bring her home to eat.
+2319|Your mom has started to forget. Oria, the elder, knows what's going on.
+2320|Lia went out last night to stop the fog and didn't come back.
+2321|Bastian went north alone to keep the fog from getting through.
+2322|Nerea opens the way to where the fog began.
+2323|Kira says Mom no longer recognizes even her own house.
+2324|The fog made the forest Guardian dangerous. He can explain where it comes from.
+2325|Eldric worked in Luminara and knows who broke the seal.
+2326|The fog got inside the Prism in the mine. Freeing it opens the way to Ilana.
+2327|Ilana knows how to calm the fog. With her help, Mom could remember again.
+2328|You promised Mom you'd be home for dinner. And there are two shadows in her window.
+2329|The fog has left Velaria. You can explore, complete quests and fill in the Spirit Log.
+2330|You can explore, complete quests and climb the Tower of Echoes.
+2331|Explore at your own pace. There are new quests and conversations
+2332|Velaria remembers. Rest for a moment
+2333|Two Old Folks and a Scarf
+2334|Take the scarf to Gaston, in the village.
+2335|From Rosa? But we haven't spoken in forty years.
+2336|Why?
+2337|…I don't remember. *Neither does she*, right? Then the fog did something good, for once.
+2338|I knitted this scarf for *Gaston*. I've been angry with him for forty years.
+2339|But this morning I forgot why. And he was cold. Will you take it to him?
+2340|Did he put it on? Did it fit him?
+2341|Tomorrow I'll invite him over to eat. If he starts to remember, I'll serve him more soup.
+2342|The Missing Song
+2343|Find 3 sheets of music near Fermin, in the forest.
+2344|I wrote a song for my wife. The wind took *three pages*.
+2345|I can play the beginning and the end. The middle part was about when I met her.
+2346|Fermin plays the whole song. In the middle part, he laughs.
+2347|It was raining. She had no umbrella and neither did I. *That* was what was missing.
+2348|An Apology on Foot
+2349|Tell Lino, in the eastern hills, that Zarco says sorry.
+2350|Zarco said sorry? In those words?
+2351|First he said “tell him he left his hammer here”. Then he said *sorry*.
+2352|Ha. Then it really was him. Tell him he can keep the hammer.
+2353|I yelled at my friend *Lino* and he went to live in the hills.
+2354|Tell him he left his hammer here. And… tell him I'm sorry. But the hammer part first.
+2355|He gave me the hammer? …I'm going to take it back to him. In person.
+2356|Painting Without Colors
+2357|Gather 3 colorful flowers in the east of the valley.
+2358|I'm a painter. The fog left me with nothing but gray.
+2359|If you bring me *three flowers*, I'll make the colors myself. The old way.
+2360|Violet, yellow, a bit of red… I know what I'm going to paint first!
+2361|It's a portrait of Ayla. The hair is a little crooked, just like in real life.
+2362|Nobody Stays Down There
+2363|Find 3 miners' helmets in the Amethyst Mines.
+2364|When the fog came, three of my people got out without their helmets. And without remembering who they were.
+2365|Each helmet has a name inside. Bring them to me and I'll find their owners.
+2366|“Olmo”. “Petra”. “Chico”… That's not his name, but it's what we call him.
+2367|My rule is simple: *nobody stays down there*. Thank you for helping me keep it.
+2368|The Map of a New City
+2369|Find 3 street drawings in Aurora and take them to Zafir, in the canyon.
+2370|I make maps. You know what's hardest? Drawing a place that *had no name* before.
+2371|The children of Aurora draw their streets. Get me *three drawings*. They're better than mine.
+2372|“Cat Street”. “The square where I fell down”. “My grandma's house”.
+2373|This is the best map I've ever seen. It won't help you get there. It'll make you *want to go*.
+2374|Balsa Seeds
+2375|Collect 3 balsa seeds in the south of Aurora.
+2376|*Balsa* is the lightest tree in the world. And it grows where nothing else will.
+2377|Madame Elara says it taught her how to teach. Will you bring me *three seeds*? I want to plant the whole street.
+2378|Light and strong at the same time. Like the girl who gave us our name.
+2379|Here, I carved an amulet from an old branch.
+2380|An Unsigned Note
+2381|Give Elian's note to Clara, in Aurora.
+2382|“I like the way you laugh. It took me a year to remember your name, and the first thing I did was write it down”.
+2383|Who sent it? It isn't signed.
+2384|Fwoo! It's Eli…!
+2385|Haha. Tell Eli… whoever it is… that I'll be at the fountain on Sunday.
+2386|I wrote a note for *Clara*. I didn't sign it. Will you give it to her?
+2387|If she asks who it was, say… the wind.
+2388|Sunday? At the fountain? THIS Sunday?
+2389|I need a shirt!
+2390|A Sword for Vera
+2391|Give the sword to Vera, the guard on Luminara's avenue.
+2392|That hilt… *My father made this*.
+2393|I left home to be a guard in Luminara. He said I was going to guard a cage. We stopped talking.
+2394|You're going to Luminara? My daughter *Vera* is a guard there. She hasn't written to me in six years.
+2395|I made her this sword the day she left. I never gave it to her. I was a stubborn mule. Will you take it to her?
+2396|Something is engraved on the blade: “So you'll use it well. And so you'll come back”.
+2397|He was right about the cage. I'm going to write to him today.
+2398|Larvae in the Quarry
+2399|Defeat 4 voracious larvae in the quarry or at Auron Gate.
+2400|*Voracious larvae* steal the children's lamps. With four fewer, we'd sleep better.
+2401|And if you can *bond* with one, even better. They're only hungry for light.
+2402|Last night we slept eight hours. Eight! My grandpa didn't know what to do with such a rested back.
+2403|A Bell for Auron
+2404|Gather 3 pieces of bronze in Auron's quarry.
+2405|In the mines, the nobles' bell rang to make us work.
+2406|I want to make one that rings for *rest*. I'm missing *three pieces of bronze*.
+2407|The bell rings for the first time. The whole town sits down at once, without anyone ordering it.
+2408|Did you hear that? That sounds like *ours*.
+2409|The Book That Snores
+2410|Find 3 loose pages in Auron.
+2411|This book snores. It means it's missing pages and can't finish dreaming.
+2412|There are *three*. They fell out when we ran from the Devourer.
+2413|Let's see… “And then Balear wept, and everyone thought it was a flood”.
+2414|A thousand years of books calling him a monster. And the truth was on a loose page.
+2415|The Longest Hide-and-Seek
+2416|Find the 3 stone dolls Tila hid in Auron.
+2417|Let's play hide-and-seek! I hid *my three stone dolls*.
+2418|I know where they are, but I'm pretending I don't.
+2419|You found them! One is called Ilana, another is Kael and the grumpy one is my grandpa.
+2420|I didn't use to play this. I was scared nobody would look for me.
+2421|The Ones Who Didn't Make It
+2422|Clean 3 stones with names on them in Auron.
+2423|A hundred of us left the mine. Sixty arrived.
+2424|There are *three stones* where I carved the names of the first who fell. Moss has covered them. My knees don't bend that far anymore.
+2425|Dew. Hammer. And Song, who was a horrible singer.
+2426|A town doesn't begin when you build the first house. It begins when you *say the names of those who are missing*.
+2427|The Lamp That Sings
+2428|Get 3 candles in Luminara for Mirlo's lamp.
+2429|Hear that? The lamp on my street *sings*. It's my sister. I know her voice.
+2430|If I get *three candles*, I can let her out without leaving the street in the dark. That way I won't get in trouble.
+2431|Mirlo opens the glass. A blue light circles his head and slips into his hood.
+2432|She tickled me! She always used to do that!
+2433|The Lady and the Lamplighter (1)
+2434|Take Perla's letter to Quin, the lamplighter of the Lower District.
+2435|Perla? I cleaned her lamps for ten years. She used to greet me by my *name*. Nobody else on that avenue did.
+2436|The letter says: “I saw your face the day you heard the lamp cry. I heard it too. What do we do?”.
+2437|…Tell her I have a plan. It's a bad one, but it's a plan.
+2438|Keep your voices down. This house is very elegant and very cowardly. So was I.
+2439|There's a lamplighter, *Quin*. Take him this letter. Don't let the guards see it.
+2440|A bad plan? Perfect. I've had thirty years of good plans, and look at the state of this city.
+2441|The Lady and the Lamplighter (2)
+2442|Defeat 4 Crystal Watchmen on Luminara's avenue.
+2443|The plan: take the lamps off the avenue and replace them with candles, without anyone noticing.
+2444|The problem: the *Crystal Watchmen*. If you clear out *four*, I'll have enough time.
+2445|I swapped nineteen! Nobody noticed. They look at the lamps so much they don't see them anymore.
+2446|Perla held the ladder. In silk gloves. She says it's the best thing she's ever done.
+2447|The Hunter Who Opened the Jars
+2448|Find 3 jars with ánimas hidden in Luminara.
+2449|You know me. In Aurora they called me the *Fire Hunter*. That wasn't my name. It was my job.
+2450|When you beat me, my own ánima looked at me. Her light had gone out *from shame*.
+2451|I hid *three jars* I never handed over. I wasn't brave: I just hid them. Help me open them.
+2452|Dario breaks the jars one by one. The lights hesitate. Then one lands on his shoulder.
+2453|She doesn't forgive me. She just… *stays*. It's more than I deserve.
+2454|Starting there worked for me.
+2455|The Guard Who Changed Sides
+2456|Defeat 4 Stained Glasses on Luminara's avenue.
+2457|I quit. Well, I haven't said so yet. First I want people to be able to leave their homes.
+2458|The *Stained Glasses* attack anyone who walks without permission. There are *four* big ones.
+2459|The avenue is clear. Today I saw two neighbors talk to each other for the first time.

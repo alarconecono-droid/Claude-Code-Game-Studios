@@ -1,0 +1,470 @@
+430|Tentacle Lash
+431|Ocher Shinobi
+432|A faceless warrior who leaps between the canyon rocks. His bond is brief but intense.
+433|Throwing Star
+434|Blinding Smoke
+435|Spookling
+436|A pumpkin-headed ghost that floats in the darkness of the mines.
+437|Hollow Whisper
+438|Pumpkin Laugh
+439|Copper Lookout
+440|An exploration robot that switched itself on in the tunnels. It carries a lamp on its head.
+441|Copper Flash
+442|Steam Pulse
+443|Crystal Shield
+444|Rufo
+445|Hi! I'm Rufo, an explorer. I look for strange footprints.
+446|They say there's a dragon skeleton that walks by itself in Ocher Canyon. I want to see it!
+447|Garret
+448|I guard the camp. No goblins get in here.
+449|I saw something with tentacles in the mine. Be careful.
+450|Keenleaf
+451|A shy leaf spirit. It hides under its green hood and walks in little hops.
+452|Leaf Slap
+453|Leaf Rain
+454|Scorcher
+455|A smiling fire jelly. It warms the hands of anyone who hugs it… carefully.
+456|Fire Puff
+457|Little Sparks
+458|Steam Automaton
+459|WARNING. PRESSURE AT MAXIMUM.
+460|It's overheating! Use *water*!
+461|Cannon Shot
+462|Tread Stomp
+463|Burning Steam
+464|A huge machine starts up among clouds of steam.
+465|It's my miners' digging machine! The fog switched it on.
+466|The machine shuts down with one last whistle.
+467|You receive Elixir ×2, Ether ×2 and the *Royal Guard* armor.
+468|A Keenleaf looks at you shyly… and jumps in to play!
+469|Item
+470|(+{} Lumens)
+471|· You get: {}
+472|A gold coin glints in the grass.
+473|A glass vial bubbles beside the path.
+474|A crystal shield rests on a rock.
+475|Royal Guard
+476|I'm the guard of this camp.
+477|The mine is full of goblins. Be careful.
+478|Zib
+479|Kira
+480|I'm late! I'm Kira, the messenger of the valley and the canyon.
+481|If you go to the canyon, say hi to Bronn, the blacksmith. And don't owe him money!
+482|You can hear the fire of the forge. Bronn is outside, next to the anvil.
+483|Bronn
+484|Ha! Hello, stranger. I'm Bronn, the best blacksmith in these mountains.
+485|If you bring money, I'll make you a better weapon.
+486|Eldric
+487|I was expecting you. I'm *Eldric*. I used to work in Luminara, the city of the nobles.
+488|The fog came out of a seal broken by a girl named *Ilana*. It was an accident. She's sixteen.
+489|The *Shadow Hunters* are after her. They work for the nobles and lock ánimas inside glass spheres.
+490|In the *Amethyst Mines*, to the north, there's a giant crystal: the *Prism*. The fog got inside it. It must be set free.
+491|Take these crystals to bond with the spirits of the canyon.
+492|You receive Bond Crystal ×5.
+493|The Prism is weak to *water*, *plant* and *shadow*. Bring spirits of those elements.
+494|Morga
+495|I'm Morga. I sell potions and crystals. What do you need, dear?
+496|The mines are north, up across the plateau. Watch out for the *goblins*: they're thieves.
+497|If you're hurt, the camp fountain will heal you.
+498|A few days ago, two women passed by, heading north. One was young, and her hands were glowing.
+499|I'm *Dara*, the head of the mine. The goblins threw us out and locked up my miners.
+500|Their boss is called *Grukk*. He guards the way to the Prism, deep in the mine.
+501|My best miner, Kael, left with the girl with the glowing hands.
+502|The fountain water glows. Your party regains its strength.
+503|Anvil Outpost. To the north: Ocher Canyon and the Amethyst Mines.
+504|Ocher Canyon. Beware of the river.
+505|Krik
+506|Kek! Give me your crystals, human!
+507|Kek! My boss Grukk is going to be angry!
+508|You already beat me. Go on, go on.
+509|You have to pay to get into the mine!
+510|Fine, go in. But it's worse inside.
+511|Grukk has a hammer bigger than you.
+512|Sunset Plateau
+513|Ocher Canyon
+514|Anvil Outpost
+515|Halt! Oh… The Guardian let you through. Then you're friends.
+516|I'm *Sylwen*, a scout. This camp is *Anvil Outpost*. There's a healing fountain, a shop and a blacksmith.
+517|Talk to *Eldric*, the mage. He knows where the fog comes from.
+518|I followed you. This tunnel goes straight to the Prism, to the north.
+519|There are treasures and goblins in the side caves. To the east there's a healing fountain.
+520|The mine spring glows with violet light. Your party regains its strength.
+521|BLOOORP! This water is MINE!
+522|It's gigantic. And it won't move just because we ask nicely.
+523|Devourling shrinks into a tiny drop and slips away through a crack.
+524|There was a chest underneath: Elixir ×2 and the *Light Mage* tunic.
+525|Gorb
+526|Grrr! This mine is ours! Out!
+527|Grrr… You hit hard.
+528|Grukk is at the back, to the north.
+529|Vex
+530|Three against three. Fair, right?
+531|Grukk says the Prism makes us strong. It scares me.
+532|Grukk
+533|HA! The Shadow Hunters pay me gold for every ánima I lock in the Prism.
+534|And yours are next!
+535|No way! The Hunters told me nobody could beat me!
+536|The Prism is right back there. Do whatever you want.
+537|I've lost my gold and my mine.
+538|Amethyst Heart
+539|Amethyst Mines
+540|Mine Entrance
+541|Nameless Echo
+542|A citizen of the city that nobody remembers. It doesn't attack out of hate, but out of loneliness.
+543|Cold Hand
+544|Murmur of Names
+545|Tracker
+546|A Shadow Hunter. He follows the trail that light leaves behind.
+547|Dull Slash
+548|Fog Net
+549|Sentinel
+550|A Shadow Hunter in obsidian armor.
+551|Obsidian Blow
+552|Dark Wall
+553|Fire Hunter
+554|The best of the Hunters. He keeps his own ánima in chains.
+555|Burn, even if it hurts you! BURN!
+556|Fwoo… Ayla, that ánima is crying.
+557|He's forcing her to fight! Now he'll attack *twice* per round.
+558|Chained Edge
+559|Rain of Embers
+560|Bondfire
+561|Shadow Chain
+562|“*Taren*, baker. He got up before everyone else so the street would smell of bread.”
+563|“*Isolde*, clockmaker. She set the clock back one minute so people would have time to say goodbye.”
+564|“A little girl.” The rain washed away her name. Only the first letter is left: *A*.
+565|The water holds a light that isn't from here. Your party regains its strength.
+566|Twilight Moor. Someone scratched off the rest of the sign.
+567|Ayla wipes the stone with her sleeve. There's a name written on it.
+568|You have recovered a name ({} of 3).
+569|You have all three names. Maybe someone could use them.
+570|Madame Elara
+571|I taught *Ilana* how to hold a teacup. Today she saved a whole city.
+572|Don't tell her I'm proud. It would go to her head.
+573|Did you read the names on the stones? Tell me.
+574|Taren. Isolde. And a little girl whose name started with A.
+575|Yesterday nobody remembered them. Thank you. Here, you've earned it.
+576|You receive {}.
+577|*Ilana* is inside the city, to the north. She knows how to awaken ánimas, but not how to ask for help.
+578|*Kael* guards the entrance. And if you see stones with names on them, read them: there are *three*. These people were forgotten.
+579|Kael
+580|My people, the *Bulbon*, have always built houses for others. Tomorrow I start building my own.
+581|Ilana is in the *square*, to the north. Watch out for the Hunter.
+582|Don't move! Oh… Your ánimas are free. Then you're not Hunters.
+583|I'm *Kael*, a miner. My people, the Bulbon, are born without ánimas. They always told us we were only good for digging.
+584|And what changed?
+585|Ilana helped me move a rock when nobody else would. I've followed her ever since.
+586|She's inside, and so are the *Shadow Hunters*. I'll clear the rocks. You run!
+587|The wall is open
+588|Rocks block the way. *Kael*, right over there, could move them.
+589|I smell ánimas. They pay very well for them in Luminara.
+590|You take people's ánimas and sell them?
+591|We lock them in glass. That's how the nobles light their lamps.
+592|The Fire Hunter… is waiting for you in the square.
+593|I had an ánima too. I think.
+594|No entry! The nobles say this city doesn't exist.
+595|Well, I'm looking right at it.
+596|…The city… does exist.
+597|I was born here. They ordered me to forget it.
+598|Ilana
+599|My ánima is called *Aurelius* and lives in my brooch. He says a noble lady doesn't greet just anyone. So I plan to greet everyone.
+600|Go home, Ayla. Your mom is waiting for you.
+601|City Square
+602|The Nameless City
+603|Twilight Moor
+604|Balsa Refuge
+605|You arrive at a cold, gray field, far from home.
+606|Look! A tree with leaves. It's the *balsa tree* from the message in the mine!
+607|Stop right there! Hands where I can see them.
+608|Is she threatening us with… a branch?
+609|A very hard branch, young man.
+610|We found this coin in the mine. It belonged to a prisoner.
+611|Ayla shows her the coin. The woman is speechless.
+612|It belongs to *Cassian*, Ilana's guardian. Then he's still alive.
+613|I'm *Madame Elara*, Ilana's teacher. I've been with her since she fled Luminara.
+614|Ilana broke the seal by accident. She thinks the fog is her fault, and she went into that city alone to stop it.
+615|The fog is erasing my mom's memories. We'll help Ilana.
+616|Fourteen days chasing you, Ilana. Your guardian already fell. Now it's your turn.
+617|Where is Cassian?
+618|Your ánima is a fire one, like mine. Why do you keep her in chains?
+619|So she won't leave me.
+620|He's fire and shadow. Let's use *water*, *earth* and *light*!
+621|The Hunter falls to his knees. Ilana comes closer and touches his ánima's chain.
+622|What are you doing? She's warm… She isn't burning me.
+623|She never wanted to hurt you.
+624|They told me you were a monster. They lied to me. Your guardian is on his way to *Luminara*. You can still catch up with him.
+625|The Hunter leaves. His ánima walks beside him, with no chain.
+626|I'm *Ilana*. I broke the seal. All of this is my fault.
+627|A deep voice comes from Ilana's brooch. It's *Aurelius*, her ánima.
+628|Aurelius
+629|A queen doesn't apologize. She gives orders.
+630|Be quiet, Aurelius.
+631|It's not your fault. The ánimas were prisoners. You opened their cage.
+632|That's what the *fog* is: ánimas who forgot who they are. We don't have to destroy it. We have to help it *remember*.
+633|But how? We don't even know what this city was called.
+634|But we know who lived here. Taren. Isolde. And a little girl whose name started with A.
+635|But we know people lived here. We read it on the stones.
+636|The fog stops, as if someone had called it by its name.
+637|The nobles erased its name so nobody would want to come back.
+638|Then give it a new one.
+639|Ilana looks at the broken square and at everyone who came to help her.
+640|*Aurora*. It will be called Aurora.
+641|The fog parts. The sun lights up the city for the first time in many years.
+642|The sun is coming out!
+643|Ilana hides her hand. Ayla catches a glimpse of a gray stain on her palm.
+644|Don't say anything. Not yet.
+645|Here, this is Cassian's coin. I think he would want you to have it.
+646|His coin… I'm going to Luminara to rescue him.
+647|And what will you do, Ayla?
+648|I promised my mom I'd be home for dinner.
+649|A portal to Velaria has opened
+650|Sit up straight, Ayla. …Look! I scolded you again without thinking. That means I'm all better.
+651|Mom opens the door and looks at Ayla as if she didn't know her.
+652|Good afternoon. Are you looking for someone?
+653|…It's me, Mom.
+654|I'm sorry, dear. I've been forgetting things lately.
+655|There are three plates on the table. One is for Ayla, but Mom no longer knows why she put it there.
+656|I'm going to stop the fog, Mom. I'll be back before dinner. I promise.
+657|What a kind girl. I hope you find who you're looking for.
+658|Ah, the girl with the fire. Did you find who you were looking for?
+659|Not yet. But I'm getting close.
+660|Take care of Brasa and come back before dinner, all right?
+661|And take care of Brasa. Oh… Did I already tell you that?
+662|Chapter 3 · The Nameless City
+663|BLOOOORP!!
+664|It's swelling up! Now it attacks twice!
+665|Where the Guardian stood, a *portal* of light appears.
+666|It leads to *Ocher Canyon*, far to the east.
+667|Then the fog comes from farther away. Let's cross when you're ready, Ayla.
+668|Chapter 2 · Ocher Canyon
+669|Oria
+670|Marisa
+671|Ilse
+672|Nerea
+673|If you weaken it in battle, it may accept a *Bond Crystal*.
+674|Beto
+675|Nina
+676|Pim
+677|I remember my whole name now!
+678|We're playing hide-and-seek. I'm counting.
+679|One, two… What came next?
+680|Luz can count to a hundred now. She won't stop.
+681|Luz forgets the numbers. I whisper them to her.
+682|Bonfire Edge
+683|Fire and sword: huge blow to one enemy
+684|Midnight Sun
+685|Fire and light on all
+686|Wellspring
+687|Greatly heals the party and restores what was forgotten
+688|Deluge of Arrows
+689|Water and bow on all
+690|Cyclone Spear
+691|Wind and spear: huge blow to one enemy
+692|Aegis of the Wind
+693|Party defense ↑ 5 rounds and bond +15
+694|Name
+695|Light on one enemy: calls it by its name
+696|Young Flame|Young Tide|Young Breeze
+697|Bonfire|Wellspring|Galewind
+698|Night Sun|Deluge|Cyclone
+699|Live Ember
+700|+20% damage to broken enemies
+701|Dew
+702|Recovers 5% HP each round
+703|Firm Root
+704|Takes 15% less damage
+705|Current
+706|Recovers 2 EP each round
+707|Bark
+708|Starts the battle with defense ↑
+709|Clear Memory
+710|Nobody can steal a name from them
+711|Echo
+712|+6 bond each round
+713|{} now lives in {}{}
+714|evolves into
+715|awakens! Its bonuses grow and it can inherit a second skill.
+716|teaches
+717|The ánima
+718|! {} learns
+719|Blotling
+720|An ink stain that eats words. When it gets fat, it sneezes letters.
+721|Strikeout
+722|Erase Word
+723|Nobody
+724|Sews onto its cape the names that people let fall.
+725|Gray Stitch
+726|Steal Word
+727|Cape of Names
+728|Steal Name
+729|Silence of the Valley
+730|Oria, Anselmo, Pim! I have them all!
+731|Fwoo! Now it steals *names*! Use *Remember* to help each other.
+732|Dawn
+733|Once it was Nobody. You gave it a name and it decided to stay.
+734|Call
+735|Clear Memory!
+736|What's my name?
+737|Forgets {}
+738|Remembers it!
+739|Remember
+740|Taren
+741|Isolde
+742|Sira
+743|What's their name?
+744|Which word did {} forget?
+745|Back
+746|Let go of that word!
+747|That wasn't it…
+748|The smell of soup
+749|Your mother, the kitchen, a rainy Sunday.
+750|The summer at the lake
+751|Lia taught you to swim by pushing you into the water.
+752|The laugh on the bridge
+753|The only time you ever saw Bastian laugh.
+754|It's a magic well. The water doesn't show Ayla's face: it shows her *memories*.
+755|Fwoo… If you give it a memory, it gives you strength. But that memory is lost *forever*.
+756|You have no memory to offer.
+757|Will you offer a memory? Whoever loses it gains 15% ATK and MAG, but will never have it again. Each memory you keep gives the party +5 bond in every battle.
+758|Offer nothing
+759|Some things you don't trade away.
+760|The water glows. A memory goes dark forever.
+761|{} feels stronger, but couldn't say what is missing.
+762|Formation
+763|Enemies
+764|hits with full strength and draws more attacks.
+765|Back row:
+766|takes 25% less damage and is attacked less, but sword and spear hits lose 15%. Bows and powers lose nothing. If nobody is left in front, the back row no longer protects.
+767|Move {} up
+768|Move {} down
+769|Back row
+770|Front row
+771|Lia is staring at the lake. She doesn't move.
+772|Lia! I looked for you everywhere!
+773|I'm sorry… Do we know each other?
+774|I'm *Mareia*, her ánima. The fog erased her memories last night. Tell her about something you lived through together.
+775|What do you tell Lia?
+776|“You taught me to swim by pushing me into the water.”
+777|Lia remembers her courage: ATK +3
+778|“When your grandma died, you stayed at my house.”
+779|Lia remembers her shelter: HP +25
+780|“You give every fish a name. This one is Ernesto.”
+781|Lia remembers her kindness: MAG +3
+782|You were screaming like a duck… Ayla! You're Ayla!
+783|Your mom made me soup without asking any questions… Ayla! It's you!
+784|That's not Ernesto. Ernesto has a spot… Oh, Ayla! Now I remember!
+785|Careful! The fog doesn't want to let go of her memories.
+786|The fog rises from the water and takes shape. It attacks!
+787|The Reflection in the Lake
+788|I knew something was missing, but I didn't know what. It was you.
+789|And where is Bastian?
+790|Last night he went alone to the *Green Path*, to the north, to keep the fog from getting through. Let's go get him.
+791|Lia joins the party.
+792|Bastian blocks the way with his spear. He's exhausted.
+793|Halt! Nobody gets through here.
+794|Bastian, it's us. Your friends!
+795|Bastian? Who's Bastian?
+796|I'm Zephyr, his ánima! An ink monster stole his *name*! I saw it!
+797|Something is laughing in the grass. It's a *Blotling*, a spirit that eats words!
+798|Blotling, thief of words
+799|The Blotling sneezes and lets go of seven letters. Put in order, they spell: BASTIAN.
+800|Bastian… Yes. That's me! Thank you.
+801|You were here all night. What were you guarding?
+802|I didn't remember. I only knew it was important. I was guarding you two.
+803|Bastian laughs. He almost never does. Ayla keeps that moment.
+804|Bastian joins the party.
+805|Careful! That *Blotling* steals words. If it steals the name of a skill, you can't use it.
+806|To get it back, choose *Remember*. Read the clue and tap the right word.
+807|And if we break its shield, it gives everything back at once! Fwoo!
+808|Fwoo! There's too much fog to go alone.
+809|Let's find *Lia* first. She's at Mirror Lake, east of the village.
+810|We can't go on without *Bastian*. He's right here, on the Green Path.
+811|The light is on in the house. Ayla knocks on the door.
+812|Who is it?
+813|It's me, Mom. Ayla.
+814|I don't know any Ayla.
+815|Someone made of fog is sitting in Ayla's chair, eating from her plate.
+816|My name is Nobody. She asked me who was there, I said “Nobody”, and she opened the door.
+817|Look at its cape. It has the *names* of everyone in the valley sewn on!
+818|One of your kind already stole mine. It won't happen again.
+819|Nobody ever gave me a name. If no one has one, it stops hurting.
+820|I understand that it hurts. But those names are theirs. Give them back!
+821|The cape tears. The names fly out and return to their owners.
+822|I have none left. How do you live without a name?
+823|You don't have to live without one. We can give you a name.
+824|You choose it, Ayla.
+825|Ember
+826|Salt
+827|What name do you give it?
+828|Because it arrived when the night was leaving.
+829|Because it only wanted to sit near the fire.
+830|Because without it, soup tastes like nothing.
+831|It repeats the name softly. {}. The fog falls from its shoulders like an old coat.
+832|{} joins your spirits
+833|There's soup on the table. That smell reminded you of something important. But you gave that memory to the well.
+834|You smell the soup before you sit down. You remember rainy Sundays with Mom. That memory is still with you.
+835|You're late for dinner, Ayla.
+836|She says it crossly. It's the most beautiful thing you've ever heard.
+837|Why are you crying? …Bastian, wipe your feet. Lia, come in, dear. And tell Brasa to stay away from the curtains.
+838|Fwoo!
+839|Something strange happens when I'm with you. I know we're friends. I don't know since when.
+840|Then we start today.
+841|Bastian laughs at something. You'd swear it's the first time you've heard him laugh.
+842|Yako
+843|I came to see how the story ended. But this smells better.
+844|Leave the chains at the door, son. And sit down.
+845|Lucian
+846|Ma'am, I… I did something very bad a long time ago.
+847|And are you fixing it? Then grab a plate.
+848|Mom. What's my name?
+849|What a question. Ayla. I gave it to you myself.
+850|Your mother counts the plates, frowns and takes out one more. She sets it in front of the empty chair.
+851|Isn't your friend eating? Sit down, {}. Nobody eats standing up in this house.
+852|{} takes the spoon with both hands. It's the first time anyone has invited them by name.
+853|A {} spirit could open it.
+854|Behind it you find {}.
+855|The brambles grew in a single night. There's something shiny inside.
+856|blows a spark and the brambles pull aside.
+857|A rock shaped like a door. It sounds hollow.
+858|leans its forehead on the stone, and the stone gives way.
+859|The crack spits out steam. It's impossible to get close.
+860|fills the crack with water and the steam settles.
+861|At the top of the tower there's a nest with something in it.
+862|flies up in one flap and comes down with the loot.
+863|There's a shape inside the ice. It's a chest.
+864|hugs the ice until it gives up.
+865|A door without a house. Darkness shows underneath it.
+866|lights up the lock. The door remembers that it's a door.
+867|Whispering Forest
+868|{} empty
+869|Weaving the world… {}%
+870|Awakening the ánimas…
+871|The game could not be loaded. Check your connection. Your save is safe.
+872|Try again
+873|Brann
+874|here
+875|You. A young guardian. She wants to cure her mom.
+876|Ayla's fire ánima. Talks a lot and whistles “fwoo!”.
+877|Ayla's friend. An archer. Her ánima is Mareia, of water.
+878|Ayla's friend. A lancer. Serious but loyal. His ánima is Zephyr, of wind.
+879|Ayla's mom. The fog is erasing her memories.
+880|The elder of Breeze Village. She gives good advice.
+881|Guardian of the Tide Shrine.
+882|A mage who worked in Luminara. He knows where the fog comes from.
+883|The girl who broke the seal by accident. She wants to fix it.
+884|Cassian
+885|Ilana's guardian. The Hunters are holding him prisoner.
+886|Ilana's teacher. She fights with a branch.
+887|A miner without an ánima. He helps Ilana.
+888|Shadow Hunters
+889|They work for the nobles. They lock ánimas in glass.
+890|The *Gray Fog* erases people's memories and names. It reached Velaria, and Ayla's mom began to forget.
+891|Oria said that Lia and Bastian went out to stop the fog and never came back.
+892|Ayla found *Lia* at the lake. The fog had taken her memories, but she got them back.
+893|A Blotling stole *Bastian's* name. They beat it and gave it back to him.
+894|Nerea gave them the *Tide Seal* so they could continue north.
+895|Mom no longer recognizes Ayla. Ayla promised to cure her before dinner.
+896|The forest Guardian woke up and explained what the fog is: *ánimas* who forgot who they are.
+897|Eldric said the fog came from a seal broken by *Ilana*, a girl hunted by the Shadow Hunters.
+898|They freed the Prism in the mine. Now they must find Ilana in the Nameless City.
+899|Kael opened the wall. Ilana is in the square, and so is the Fire Hunter.

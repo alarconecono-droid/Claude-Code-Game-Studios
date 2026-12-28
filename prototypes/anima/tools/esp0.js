@@ -1,0 +1,2 @@
+const {open}=require('./lib.js');(async()=>{const {b,p}=await open('http://localhost:8123/prueba.html',{vp:{width:390,height:844}});const E=s=>p.evaluate(s=>__X.ev(s),s);
+await E(`(()=>{newGame();S.party=newParty().slice(0,3);['brotin','hongo','ondino','ventisca','lucela','aurelia','polilla','glacial','musgel','llamin','brotin'].forEach((k,i)=>addSpirit(k,3+i));S.mode='map';titleEl.classList.add('hide');MT='esp';openGroup();0})()`);await p.waitForTimeout(1500);await p.screenshot({path:'ev/e0.png'});await b.close()})()

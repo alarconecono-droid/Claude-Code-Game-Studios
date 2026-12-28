@@ -1,0 +1,430 @@
+0|Ánima: Echoes of the Bond
+1|You reach the Northern Shrine
+2|Slide your finger to walk · When “!” appears, press A · Follow the golden arrow
+3|Additional art: Hyptosis (CC-BY 3.0, OpenGameArt) · Forest tileset: free_pixel_16_woods · Animated monsters: Luiz Melo (CC0) · Gallery sprites: SpriteGen · Creatures: sculpted in 3D for this game
+4|Turn your phone
+5|Ánima is played in portrait mode.
+6|Weaving the world…
+7|Sound
+8|Action
+9|Ayla
+10|Brasa
+11|Young guardian of Breeze Village. Impulsive, brave and loyal to the end.
+12|A fox of flame born from the last bonfire of its village. When summoned, it burns all enemies and breaks their shields.
+13|Lia
+14|Mareia
+15|Archer and healer from the lakes of Ondalia. She watches before she speaks.
+16|A bird-fish that sings before the rain. When summoned, she heals the party and revives the fallen.
+17|Bastian
+18|Zephyr
+19|Veteran lancer from the Windy Peaks. Speaks little and protects a lot.
+20|A wind owl that sees what others forget. When summoned, he lashes foes with wind and the party acts first next round.
+21|Fiery Slash
+22|Fire on one enemy
+23|Double Cut
+24|Sword ×2 on one enemy
+25|Ember Rain
+26|Fire on all
+27|Dew Arrow
+28|Water on one enemy
+29|Rain of Arrows
+30|Bow ×3 at random
+31|Healing Tide
+32|Heals the whole party
+33|Gust
+34|Wind on all
+35|Triple Thrust
+36|Spear ×3 at random
+37|Wall of Air
+38|Party defense ↑ 3 rounds
+39|Ivy Whip
+40|Plant on one enemy
+41|Seismic Root
+42|Plant on all
+43|Spark
+44|Blaze
+45|Bubble
+46|Torrent
+47|Water on all
+48|Wind Cut
+49|Wind on one enemy
+50|Tornado
+51|Rock Throw
+52|Earth on one enemy
+53|Rockslide
+54|Earth on all
+55|Flash
+56|Light on one enemy
+57|Aurora
+58|Light on all
+59|Shadow Veil
+60|Shadow on one enemy
+61|Toxic Spore
+62|Dust of Oblivion
+63|Shadow on all
+64|Fire
+65|Water
+66|Plant
+67|Wind
+68|Earth
+69|Light
+70|Shadow
+71|Thornling
+72|A curious sprout that naps in the sun along the Green Path.
+73|Sharp Leaf
+74|Drowsy Pollen
+75|Branchmaw
+76|Its roots hold up entire hillsides.
+77|Trunk
+78|Cinderer
+79|Born from the embers the fog could not put out.
+80|Smoke Cloud
+81|Pyrofang
+82|Its mane burns brighter when it protects someone.
+83|Fiery Claw
+84|Squallet
+85|A drop with eyes. It mimics the sound of rain.
+86|Splash
+87|Shipsinker
+88|Guides lost fish back to the lake.
+89|Hydro Jet
+90|Galeclaw
+91|A tiny bird that rides the air currents.
+92|Peck
+93|Whirlwind
+94|Blizzard
+95|When it opens its wings, the sky clears.
+96|Cutting Wing
+97|Granitor
+98|Sleeps for centuries underground and wakes up hungry for minerals.
+99|Tremor
+100|Petragor
+101|The crystals on its back hold light from other ages.
+102|Charge
+103|Wisplight
+104|Rare and shy. Its light drives back the Gray Fog.
+105|Glow
+106|Aurelia
+107|They say an aurora is born every time an Aurelia smiles.
+108|Spear of Light
+109|Forgetter
+110|Fog that took shape. It doesn't remember which spirit it came from.
+111|Engulf
+112|Cold Fog
+113|Wandering Mycelium
+114|Walks at night looking for a fallen log to sleep in.
+115|Headbutt
+116|Spores
+117|Mourning Moth
+118|Its wings scatter a dust that makes you forget.
+119|Cutting Flutter
+120|Coralia
+121|Nerea's companion. Her coral antlers glow underwater.
+122|High Tide
+123|Coral Ray
+124|Hollow Guardian
+125|Hollow Claw
+126|Gray Fog
+127|Howl of Oblivion
+128|Earthquake
+129|Weapon
+130|Armor
+131|Accessory
+132|Potion
+133|Restores 70 HP (or 25%) to one ally
+134|Greater Potion
+135|Restores 180 HP (or 50%) to one ally
+136|Ether
+137|Restores 15 EP to one ally
+138|Forest Incense
+139|Restores 50 HP (or 20%) to the whole party
+140|Ánima Tear
+141|Revives one ally with half HP
+142|Elixir
+143|Fully restores one ally's HP and EP
+144|Bond Crystal
+145|Bonds with a wild spirit (works better if it is weak or broken)
+146|Iron Sword
+147|Ember Blade
+148|Willow Bow
+149|Dew Bow
+150|Ash Spear
+151|Zephyr Spear
+152|Travel Tunic
+153|Scale Mail
+154|Mist Cloak
+155|Ring of Vigor
+156|Swift Feather
+157|Mana Brooch
+158|Tide Pearl
+159|Bond Amulet
+160|Sword
+161|Bow
+162|Spear
+163|In the valley of Velaria, every person is born joined to a spirit. It is called an *ánima*, and it lends them its power.
+164|Far from here, in the city of *Luminara*, the nobles locked away their people's ánimas to keep their strength for themselves.
+165|Fourteen nights ago, a girl touched the seal that held them.
+166|The seal broke. Out of it came the *Gray Fog*, which erases people's memories and names.
+167|And this morning, the fog reached Velaria.
+168|Mom
+169|Ayla, aren't you having breakfast? How strange… A moment ago I knew what day it was.
+170|I put three plates on the table, but I can't remember who the other two are for.
+171|They're for *Lia* and *Bastian*, Mom. They're my best friends. They eat breakfast here every day.
+172|Fwoo! Well, they didn't come today. And there's fog outside.
+173|Let's go find them, Brasa. First we'll talk to *Oria*, the village elder, in the square.
+174|A wild *Thornling*! Let's make friends with it. First, *lower its health* or break its shield.
+175|Then choose *Items* and throw it a *Bond Crystal*. If it's weak, it will agree to come with us.
+176|Look at the *shield* number under the enemy. Next to it are its *weaknesses*. Each “?” is revealed when you hit it.
+177|If you hit it with something that hurts it, it loses 1 shield. This one is weak to *swords* and *bows*!
+178|When the shield reaches 0, the enemy is *BROKEN*: it loses its turn and takes double damage.
+179|Each turn you gain one *Boost* point. Spend it to hit several times. Save it for when the enemy is broken!
+180|…I don't… remember… who… I am…
+181|It's the *Guardian* who protects the forest! The fog took his memories, and now he attacks everyone.
+182|He's shadow and earth. Let's use *light*, *water* and *plant*.
+183|We have to beat him so he'll wake up. All together!
+184|I… REMEMBER… NOTHING!
+185|He's furious! From now on he attacks *twice* per round.
+186|The fog drifts away. The Guardian is a good spirit once again.
+187|Guardian
+188|Thank you. I had forgotten even my own name.
+189|The fog isn't a monster. It's thousands of *ánimas* who were locked away and no longer remember who they are.
+190|They are all heading for the *Nameless City*, very far from here. Cross the portal and keep going north.
+191|If they can remember again… so can my mom.
+192|On your feet!
+193|Restored!
+194|Bond +{} at the start
+195|Basic gear
+196|Bond +{}
+197|Same numbers
+198|Cross the portal and go home
+199|Talk to Kael, by the wall
+200|Find Ilana to the north · Stones {}/3
+201|Velaria remembers. Explore at your own pace
+202|Go home to Breeze Village
+203|Cross the portal in the mine
+204|Something is wrong with Mom. Go home
+205|The mines shine again
+206|Free the Prism
+207|Defeat Grukk, deep in the mine
+208|The canyon is calm
+209|Talk to Eldric at Anvil Outpost
+210|Go to the Amethyst Mines, to the north
+211|The valley is calm
+212|Cross the shrine portal
+213|Talk to Oria in the square
+214|Find Lia at Mirror Lake, to the east
+215|Find Bastian on the Green Path, to the north
+216|Defeat Nerea at the northern shrine
+217|Awaken the Guardian, to the north
+218|Skip ▸▸
+219|Tobias
+220|Status
+221|Spirits
+222|Gear
+223|Items
+224|Map
+225|Journal
+226|Quests
+227|Haven
+228|Settings
+229|Lumens:
+230|· Seals:
+231|Tide
+232|Level {} · {} · {}
+233|HP {}/{} · EP {}/{} · ATK {} · MAG {} · DEF {} · RES {} · SPD {}
+234|Ánima: {}.
+235|({} of 3){}
+236|Support spirit:
+237|· evolves at level {} after being summoned {} times (so far: {})
+238|seen ·
+239|bonded out of {}. Each hero can carry one spirit: it gives them strength and a skill. The more they fight together, the more powers it teaches them.
+240|{} · Lv {} {}
+241|Affinity {}/100
+242|Upgrade
+243|Affinity
+244|Supports {}
+245|Unassigned
+246|· evolves at Lv {}
+247|· awakened
+248|· awakens at Lv 12 with affinity 30
+249|changes to {}
+250|Remove
+251|It disappears and passes down {}
+252|Are you sure? Tap again
+253|Merge with {}
+254|You don't have any spirits yet. Weaken a wild one in the tall grass and use a Bond Crystal.
+255|Weaknesses discovered
+256|When you hit a weakness, it will be noted here and shown in future battles.
+257|Spirit Log
+258|You
+259|Goal
+260|Fountain
+261|Chest
+262|Person
+263|Area map
+264|Use
+265|HP {}/{} · EP {}/{}
+266|Your bag is empty.
+267|Unused gear: {}.
+268|ATK {} · MAG {} · DEF {} · RES {} · SPD {} · HP {} · EP {}
+269|Change
+270|You don't have any other gear for this slot yet.
+271|{} · Lumens:
+272|“Fresh from the cauldron, dear.”
+273|“It's all natural, straight from my garden.”
+274|“Desert prices, palace quality.”
+275|“Welcome! Look at what I've got.”
+276|{} · you have {}
+277|Buy
+278|Weapons and armor
+279|Equip it in Menu › Gear.
+280|Bronn: “Dwarven steel. Doesn't bend, doesn't break.” · Lumens:
+281|Forged items go to your bag: equip them in Menu › Gear.
+282|Forge
+283|Bronn: “Bring me crystal from the bottom of the mine and I'll make you something even I have never seen.”
+284|Close
+285|Shop
+286|Bronn's Forge
+287|Menu
+288|Save game
+289|You used {}
+290|Hollow Forest Shrine
+291|Ash Pass
+292|Tide Shrine
+293|Green Path
+294|Breeze Village
+295|Saurian
+296|A rock lizard that hunts along the edge of the cliffs.
+297|Rock Bite
+298|Shadow Tail
+299|Sandasp
+300|A golden snake that swims under the sand.
+301|Constrict
+302|Sandstorm
+303|Firebrand
+304|Burning Slash
+305|Sparks
+306|Gelidor
+307|Firebrand's icy cousin. It lives by the springs in the mine.
+308|Frozen Edge
+309|Mudlump
+310|A mud golem that repairs collapsed tunnels.
+311|Mud Fist
+312|Mire
+313|Shadegazer
+314|Sees in total darkness. Hates lantern light.
+315|Dark Gaze
+316|Flutter
+317|Geodont
+318|A living crystal. Miners used to follow it to find ore.
+319|Prismatic Ray
+320|Shards
+321|Hippodrake
+322|Jet
+323|Wave
+324|Draconda
+325|Dragon of the deep waters. Very few have seen it.
+326|Abyssal Bite
+327|Tidal Wave
+328|Corroder
+329|A freshwater jelly. It puffs up when it rains.
+330|Soft Blow
+331|Magmor
+332|A drop of warm magma. It likes to sleep on sunny rocks.
+333|Magma Splash
+334|Eruption
+335|Bogling
+336|A moss jelly that grows where the dew falls.
+337|Vines
+338|Howler
+339|A mine bat. It travels in noisy flocks.
+340|Bite
+341|Screech
+342|Glacial Prison
+343|Ice that never melts. Rare and very tough.
+344|Icy Ray
+345|Refraction
+346|Goblin Scout
+347|Stab
+348|Smoke Bomb
+349|Goblin Thief
+350|Knife Slash
+351|Energy Theft
+352|Goblin Miner
+353|Pickaxe Blow
+354|Cave-in
+355|Goblin Warrior
+356|Scimitar
+357|War Cry
+358|Foreman Grukk
+359|Axe Blow
+360|Gunpowder
+361|Devourling
+362|Crush
+363|Deluge
+364|Hollow Prism
+365|…LIGHT… WITHOUT… A BOND…
+366|Sylwen
+367|It's cracking! Careful: now it attacks *twice* per round.
+368|Crystal Rain
+369|Solar Blade
+370|Sunset Bow
+371|Basalt Spear
+372|Saurian Breastplate
+373|Amethyst Cloak
+374|Ruby Ring
+375|…Only… fog… is left…
+376|Dara
+377|That crystal is the *Prism*, the heart of the mine! The fog got inside it, just like it did with the Guardian.
+378|It's earth and light. Use *water*, *plant* and *shadow*.
+379|Then we break it and let the fog out.
+380|The Prism breaks and the fog leaves the mine. The walls shine once more.
+381|You did it! My friends are free.
+382|Among the crystals lies a *gold coin* with the seal of a noble family from Luminara.
+383|It belonged to a prisoner they kept here. His name is Cassian. The *Shadow Hunters* took him away in chains.
+384|He left a message on the wall for someone called *Ilana*: “Go north. Look for the balsa tree.”
+385|Ilana is the one who broke the seal. If we find her, maybe she'll know how to stop the fog and cure Mom.
+386|Where the Prism stood, a *portal* appears. It leads north.
+387|Morbcap
+388|A grumpy mushroom from the canyon. Its spores put to sleep whoever wakes it.
+389|Fungal Punch
+390|Spore Cloud
+391|Ossuary
+392|An ancient mine guardian. Its bond survived even death.
+393|Rusty Slash
+394|Shield Wall
+395|Baleful Eye
+396|A flying eye that watches over the tunnels. It never blinks.
+397|Chomp
+398|Blinding Gaze
+399|Galewind
+400|A spectral knight in a red cape. He roams the plateau looking for someone to protect.
+401|Wind Thrust
+402|Radiant Gust
+403|Umbrabeast
+404|GRRRAAAH…
+405|It's growing! It's weak to *wind* and *light*. Now!
+406|Shadow Claw
+407|Shadow Howl
+408|Dark Tide
+409|A shadow beast steps out from among the rocks.
+410|Grrr! It hates… the light!
+411|That's not a wild spirit. It's fog that took the shape of a wolf.
+412|The beast vanishes with the wind.
+413|You receive Elixir ×1, Bond Crystal ×3 and Ruby Ring.
+414|A fire spirit born from the last bonfire of its village. It floats beside Ayla and, when summoned, burns all enemies and breaks their shields.
+415|A water spirit from the lakes of Ondalia. When summoned, she heals the party and revives the fallen.
+416|Fossirex
+417|The skeleton of an ancient dragon from the canyon. The fog made it walk again, but its bond is noble.
+418|Fossil Bite
+419|Bone Roar
+420|Abysmea
+421|A specter from the deep springs. Her song drowns the light of the lanterns.
+422|Spectral Tide
+423|Abyssal Lament
+424|Legionary
+425|A skeleton soldier who still watches over the tunnels he swore to protect.
+426|Rusty Sword Blow
+427|Rush
+428|Strangler
+429|A mass of tentacles that bounces in the puddles of the mine. Curious, not evil.
