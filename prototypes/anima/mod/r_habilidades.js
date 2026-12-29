@@ -56,7 +56,7 @@ function gastaBuf(){for(const h of S.party){const b=h.buffs||{};if(h.hp<=0){h.bu
 const bufHTML=h=>h.hp>0&&h.buffs?Object.keys(h.buffs).filter(k=>h.buffs[k]>0).map(k=>`<img class="bfi" src="${iconURL(BUFS[k][2])}" alt="${BUFS[k][0]} arriba, ${h.buffs[k]} rondas">`).join(''):'';
 function dibBuf(c,h,x,y){const L=Object.keys(h.buffs||{}).filter(k=>h.buffs[k]>0);L.forEach((k,i)=>drawIcon(c,BUFS[k][2],x-L.length*9+i*18,y,17))}
 /* --- listas --- */
-const habFila=(k,x='')=>`<li><img src="${iconURL(SK[k].types?SK[k].types[0]:SK[k].ic||(SK[k].kind==='heal'?'cura':'escudo'))}" alt=""><span><b>${esc(SK[k].name)}</b> · ${SK[k].cost} PE<br>${esc(SK[k].desc)}${x?`<em>${x}</em>`:''}</span></li>`;
+const habFila=(k,x='')=>`<li><img src="${icoSk(k)}" alt=""><span><b>${esc(SK[k].name)}</b> · ${SK[k].cost} PE<br>${esc(SK[k].desc)}${x?`<em>${x}</em>`:''}</span></li>`;
 const HABO=new Set();
 function panelHab(h){const T=hsk(h),E=supSkills(h).filter(k=>!T.includes(k)),F=HAB5[h.id].map((k,i)=>[k,'Se aprende en nivel '+HNV[i]]).concat(ANI_SK[h.id].map((k,i)=>[k,`Al evolucionar su ánima (nivel ${EVA[i][0]})`])).filter(([k])=>!T.includes(k)),s=spiritOf(h);
  return`<details class="habs" data-hab="${h.id}" ${HABO.has(h.id)?'open':''}><summary>Habilidades: ${T.length+E.length}${F.length?` · ${F.length} por aprender`:''}</summary><ul>${T.map(k=>habFila(k)).join('')}${E.map(k=>habFila(k,'Gracias a '+esc(spNom(s)))).join('')}</ul>${F.length?`<b class="pa">Por aprender</b><ul class="fut">${F.map(([k,x])=>habFila(k,x)).join('')}</ul>`:''}</details>`}
