@@ -130,5 +130,5 @@ Habilidades: {}=>Skills: {}
 Lo lleva {}: se intercambian=>Carried by {}: they trade places
 {} PE · {} · de {}=>{} EP · {} · from {}
 · de {}=>· from {}
-Arte adicional: Hyptosis (CC-BY 3.0, OpenGameArt) · Tileset de bosque: free_pixel_16_woods=>Additional art: Hyptosis (CC-BY 3.0, OpenGameArt) · Forest tileset: free_pixel_16_woods
-Arte adicional: Hyptosis (CC-BY 3.0, OpenGameArt)=>Additional art: Hyptosis (CC-BY 3.0, OpenGameArt)
+Correr=>Run
+Si mantienes la dirección, el grupo pasa de caminar a correr.=>Hold a direction and the party goes from walking to running.

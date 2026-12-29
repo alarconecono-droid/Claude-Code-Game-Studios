@@ -87,7 +87,7 @@ R(" for(let y=y0,pa=1;y<h;y+=pa){const d=cm.h*cm.f/(y+pa/2-cm.hy);let z="," if(!
 R("function buildBattleBG(){const sc=1,","function buildBattleBG(){const sc=HQ.q>1&&!HQ.lig?clamp(DPR,1,1.5):1,")
 R("p.vy+=160*dt;","p.vy+=(p.g??160)*dt;")
 R("if(!(u.hp>0&&!u.cap&&mallaU(","if(!(u.hp<=0&&muere(c,u))&&!(u.hp>0&&!u.cap&&mallaU(")
-mods=''.join(open('mod/'+f).read() for f in ['a_arte.js','b_datos.js','c_mundo.js','d_historia.js','e_encargos.js','f_claro.js','g_cine.js','h_fin.js','i_luz.js','j_vinculo.js','k_remaster.js','l_nombres.js','m_impacto.js','n_criaturas.js','o_sonido.js','p_habla.js','q_espiritus.js','r_habilidades.js','s_build.js','t_anima.js','t_relato.js','t_poses.js','u_tiempo.js','v_idioma.js','w_musica.js','x_cuatro.js'])
+mods=''.join(open('mod/'+f).read() for f in ['a_arte.js','b_datos.js','c_mundo.js','d_historia.js','e_encargos.js','f_claro.js','g_cine.js','h_fin.js','i_luz.js','j_vinculo.js','k_remaster.js','l_nombres.js','m_impacto.js','n_criaturas.js','o_sonido.js','p_habla.js','q_espiritus.js','r_habilidades.js','s_build.js','t_anima.js','t_relato.js','t_poses.js','u_tiempo.js','v_idioma.js','w_musica.js','x_cuatro.js','y_original.js','z_corre.js'])
 R("for(const u of U){if(u.side==='h')drawEsp(c,u);","for(const u of U){if(u.side==='h')drawEsp(c,u);else humoIra(c,u);")
 R("if(u.flash>0){c.globalAlpha=Math.min(1,u.flash)*(u.alpha??1);if(u.anim||HQ.q<1)","if(u.flash>0){c.globalAlpha=Math.min(1,u.flash)*(u.alpha??1);if(u.hp>0&&!u.cap&&MALLA.lista()){}else if(u.anim||HQ.q<1)")
 R("(opt.noBoss&&e.kind==='boss')","(opt.noBoss&&VIVO(e))")
@@ -194,9 +194,18 @@ def renombra(t):
         if k in('bruma',): t=t.replace("name:'"+a+"'","name:'"+z+"'");continue
         t=re.sub(r'(?<![\wáéíóúñ])'+a+r'(?![\wáéíóúñ])',z,t)
     return t
+for a,z in (("SPR.cliff[(x*7+y)%3]","(SPR.cliffC?SPR.cliffC[((hash(x>>2,y+5)*3)|0)*4+(x&3)]:SPR.cliff[(x*7+y)%3])"),
+  ("t==='O'?SPR.oreFace[(x*3+y)%4]:SPR.caveFace","t==='O'?(SPR.oreC?SPR.oreC[((x*3+y)%4)*4+(x&3)]:SPR.oreFace[(x*3+y)%4]):(SPR.caveC?SPR.caveC[x&3]:SPR.caveFace)"),
+  ("P.t+dt*4.6","P.t+dt*(P.vel||4.6)"),("add(visteMapa(h,mv?anda(F,","add(visteMapa(h,mv?andaC(h.id,d,F,"),
+  ("${sw('comp','Compañeros en el mapa'","${sw('cor','Correr','Si mantienes la dirección, el grupo pasa de caminar a correr.')}${sw('comp','Compañeros en el mapa'"),
+  ("[.66,.6,.86],[.17,.13,.24]","[.66,.6,.86],[.74,.66,1]")):   # cortes de roca del autor (mod/y_original.js)
+    assert s.count(a)==1,a
+    s=s.replace(a,z)
 for a in (' · Monstruos animados: Luiz Melo (CC0) · Sprites de galería: SpriteGen',):  # ese arte ya no se usa
     s=s.replace(a,'');mods=mods.replace(a,'')
 s=s.replace(' · Criaturas: esculpidas en 3D para este juego','')
+import re as _r
+s=_r.sub(r'<br>Arte adicional: Hyptosis[^<]*(?=</small>)','',s);mods=_r.sub(r'<br>Arte adicional: Hyptosis[^<]*(?=</small>)','',mods)
 s=renombra(s);mods=renombra(mods)
 mods=mods.replace("Object.assign(REFU,{auron:[14,58],luminara:[14,69]});\n","")
 k="window.__anima={"

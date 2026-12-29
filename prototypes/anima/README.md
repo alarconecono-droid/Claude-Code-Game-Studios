@@ -28,4 +28,4 @@ Las utilidades que recortan sprites o generan sonidos necesitan los archivos ori
 
 ## Créditos
 
-Basado en la novela «La Arquitecta de la Singularidad». Arte adicional: Hyptosis (CC-BY 3.0, OpenGameArt). Tileset de bosque: free_pixel_16_woods. Efectos de sonido: Kenney.nl, OpenGameArt y FSD50K (CC0). Música, personajes, criaturas y retratos: propios del juego.
+Basado en la novela «La Arquitecta de la Singularidad». Efectos de sonido: Kenney.nl, OpenGameArt y FSD50K (CC0). Música, personajes, criaturas, escenarios y retratos: propios del juego.

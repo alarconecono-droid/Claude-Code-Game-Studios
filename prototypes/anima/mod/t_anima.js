@@ -13,7 +13,7 @@ function parpa(s,L,C){const c=mk(s.width,s.height),g=c.getContext('2d',{willRead
 const cierra=(k)=>{const t=(S.t+k*1.37)%4.3;return t<.11||(k%2<1&&t>.24&&t<.33)};
 /* ================= EN BATALLA ================= */
 {const _a=animFrame;animFrame=function(u){if(u.side!=='h'||!u.anim||!u.anim.k3||!u.anim.atk)return _a(u);const A=u.anim,t=S.t;
-  if(u.corre){const k=(t-u.corre.t)/u.corre.d,N=NPF[NOMH[u.id]];if(k<1&&N&&u.hp>0){const q=Math.max(0,k);u.ox=W*.5*(1-q)*(1-q*.25);return visteMapa(u,anda(N[1],t*1.75+u.i*.3))}u.corre=null;u.ox=0}
+  if(u.corre){const k=(t-u.corre.t)/u.corre.d,N=NPF[NOMH[u.id]];if(k<1&&N&&u.hp>0){const q=Math.max(0,k);u.ox=W*.5*(1-q)*(1-q*.25);return visteMapa(u,andaC(u.id,1,N[1],t*1.75+u.i*.3,1))}u.corre=null;u.ox=0}
   if(u.hp<=0)return _a(u);
   if(u.atkT!=null&&t-u.atkT<A.atk.length/FA)return _a(u);
   if(u.flash>.9||(u.hitT!=null&&t-u.hitT<A.hit.length/26))return _a(u);
