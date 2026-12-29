@@ -87,7 +87,7 @@ R(" for(let y=y0,pa=1;y<h;y+=pa){const d=cm.h*cm.f/(y+pa/2-cm.hy);let z="," if(!
 R("function buildBattleBG(){const sc=1,","function buildBattleBG(){const sc=HQ.q>1&&!HQ.lig?clamp(DPR,1,1.5):1,")
 R("p.vy+=160*dt;","p.vy+=(p.g??160)*dt;")
 R("if(!(u.hp>0&&!u.cap&&mallaU(","if(!(u.hp<=0&&muere(c,u))&&!(u.hp>0&&!u.cap&&mallaU(")
-mods=''.join(open('mod/'+f).read() for f in ['a_arte.js','b_datos.js','c_mundo.js','d_historia.js','e_encargos.js','f_claro.js','g_cine.js','h_fin.js','i_luz.js','j_vinculo.js','k_remaster.js','l_nombres.js','m_impacto.js','n_criaturas.js','o_sonido.js','p_habla.js','q_espiritus.js','r_habilidades.js','s_build.js','t_anima.js','t_relato.js','t_poses.js','u_tiempo.js','v_idioma.js','w_musica.js','x_cuatro.js','y_original.js','z_corre.js','z_laminas.js','za_bestias.js','z_efectos_d.js','zb_efectos.js'])
+mods=''.join(open('mod/'+f).read() for f in ['a_arte.js','b_datos.js','c_mundo.js','d_historia.js','e_encargos.js','f_claro.js','g_cine.js','h_fin.js','i_luz.js','j_vinculo.js','k_remaster.js','l_nombres.js','m_impacto.js','n_criaturas.js','o_sonido.js','p_habla.js','q_espiritus.js','r_habilidades.js','s_build.js','t_anima.js','t_relato.js','t_poses.js','u_tiempo.js','v_idioma.js','w_musica.js','x_cuatro.js','y_original.js','z_corre.js','z_laminas.js','za_bestias.js','z_efectos_d.js','zb_efectos.js','zc_sonido.js'])
 R("for(const u of U){if(u.side==='h')drawEsp(c,u);","for(const u of U){if(u.side==='h')drawEsp(c,u);else humoIra(c,u);")
 R("if(u.flash>0){c.globalAlpha=Math.min(1,u.flash)*(u.alpha??1);if(u.anim||HQ.q<1)","if(u.flash>0){c.globalAlpha=Math.min(1,u.flash)*(u.alpha??1);if(u.hp>0&&!u.cap&&MALLA.lista()){}else if(u.anim||HQ.q<1)")
 R("(opt.noBoss&&e.kind==='boss')","(opt.noBoss&&VIVO(e))")
@@ -185,7 +185,7 @@ R("${releer()}<h3 class=\"dh\">Qué ha pasado</h3>","${releer()}${galeria()}<h3 
 R("await loadGente();await loadRet();","await loadGente();await loadPOSE();await loadRet();window.__cr=[curaRet(),mentonAyla()];")
 R("(FOL.fx+(P.fx-FOL.fx)*FOL.v)*TS+8","(FOL.fx+(P.fx-FOL.fx)*FOL.v+apartaBrasa())*TS+8")
 R("<span>${horaG()}</span></div>`","<span>${horaG()}</span></div>${tjLinea()}`")
-R("const panelAjustes=()=>panelFx()+","const panelAjustes=()=>`<h3 class=\"fh\">Idioma</h3><div style=\"text-align:center\">${idiHTML()}</div>`+panelFx()+")
+R("const panelAjustes=()=>panelFx()+","const panelAjustes=()=>`<h3 class=\"fh\">Idioma</h3><div style=\"text-align:center\">${idiHTML()}</div><h3 class=\"fh\">Sonido</h3><div class=\"filaSon\">${botSon()}<button type=\"button\" class=\"sbtn\" id=\"bProbar\">Probar sonido</button></div>`+panelFx()+")
 R("for(const ch of tx){if(ch==='*')","for(const ch of TR(tx)){if(ch==='*')")
 R("const NEG=t=>esc(t)","const NEG=t=>esc(TR(t))")
 import json,re
