@@ -22,8 +22,10 @@ RPG HD-2D para navegador (HTML, Canvas y WebGL, sin dependencias), en español e
 
 `juego/prueba.html` expone funciones internas para las pruebas: no publicarla.
 
+La música se graba con `node tools/mus_graba.js` (partituras en `TEMAS`).
+
 Las utilidades que recortan sprites o generan sonidos necesitan los archivos originales, que no están aquí; sus resultados sí están en `juego/img` y `juego/sfx`.
 
 ## Créditos
 
-Basado en la novela «La Arquitecta de la Singularidad». Arte adicional: Hyptosis (CC-BY 3.0, OpenGameArt). Monstruos animados: Luiz Melo (CC0). Sprites de galería: SpriteGen.
+Basado en la novela «La Arquitecta de la Singularidad». Arte adicional: Hyptosis (CC-BY 3.0, OpenGameArt). Tileset de bosque: free_pixel_16_woods. Efectos de sonido: Kenney.nl, OpenGameArt y FSD50K (CC0). Música, personajes, criaturas y retratos: propios del juego.

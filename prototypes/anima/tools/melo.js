@@ -1,0 +1,3 @@
+const {open}=require('./lib.js');(async()=>{const {b,p}=await open('http://localhost:8123/prueba.html');
+console.log(await p.evaluate(()=>__X.ev(`JSON.stringify({m:Object.entries(MSP).filter(([k,v])=>['goblin','seta','osario','ojo'].includes(v)||['kobold','setamor','osario','ojerizo'].includes(k)),nom:['kobold','setamor','osario','ojerizo','trasgo','orco'].map(k=>[k,SP[k]&&SP[k].name,MSP[k],SP[k]&&SP[k].desc,SP[k]&&SP[k].types,SP[k]&&SP[k].acts.map(a=>a.name)]),dir:Object.keys(MANIM.goblin||{})},null,1)`)));
+const L=await p.evaluate(()=>__X.ev(`JSON.stringify(['goblin','osario','ojo','seta'].map(k=>[k,['idle','atk','hit','die'].map(a=>[a,(MANIM[k][a]||[]).map(c=>c.toDataURL())])]))`));require('fs').writeFileSync('falta/melo.json',L);await b.close()})()

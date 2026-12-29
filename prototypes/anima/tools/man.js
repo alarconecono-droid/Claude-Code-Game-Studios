@@ -1,0 +1,1 @@
+const {open}=require('./lib.js');(async()=>{const {b,p}=await open('http://localhost:8123/prueba.html');console.log(await p.evaluate(()=>__X.ev(`JSON.stringify({man:Object.keys(MANIM).filter(k=>!/^e3_/.test(k)),hy:Object.keys(HY),npfSin:[...new Set(Object.values(LV).flatMap(l=>l.ent.filter(e=>e.kind==='npc').map(e=>e.name)))].filter(n=>!NPF[n])})`)));await b.close()})()
